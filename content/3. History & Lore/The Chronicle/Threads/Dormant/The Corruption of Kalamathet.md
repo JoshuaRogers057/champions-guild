@@ -1,15 +1,17 @@
 ---
 title: "The Corruption of Kalamathet"
+aliases:
+  - "3. History & Lore/The Chronicle/Threads/Quiet/The Corruption of Kalamathet"
 tags:
   - chronicle
   - thread
-  - status/quiet
+  - status/dormant
   - scale/nation
 chronicle-thread-id: 20
 ---
 
 <!-- chronicle:top:start -->
-> [!info] **Quiet** · Nation · Crises & Wars · last moved 16 Aug 1026
+> [!info] **Dormant** · Nation · Crises & Wars · last moved 16 Aug 1026
 
 ## Where it stands
 

@@ -35,7 +35,7 @@ Spens is rebuilding after a coalition of pirate crews from the Dreadwake took it
 The Dome Crisis began at a masquerade in August 1025. When members of the Guild killed the vampire lord Tavard there, the vampires he held in thrall went free, and one of them, the necromancer Dr. Vathros, went his own way. He went to the Dome over Zindariel, which had stood long before him and whose making nobody understands, and made it his headquarters, since necromancy is stronger inside it than anywhere else in Eryndor. There he studied it until he learned how to make more, and many of the monsters that have since spread across the continent came out of his laboratories. In the summer of 1026, known by then as the Vivisectionist, he went to war and raised new domes, each about a mile across, over the vault beneath the Veilkeepers' manor at Oathend, the wreck of Castle Bran and Greyspire Fortress. When the Guild reached him in his castle in August he was a lich as well as a vampire, the first time anyone had seen him in that form. They destroyed him, but the only one known to understand how to unmake the domes took that knowledge with him. Lord Mask, Lady Mask and Lord Varos remain at large. In October, members of the Guild who tested a defensive bunker for Professor Honeywell found it built on specimens taken from the domes, and destroyed it. The map of Eryndor has been permanently changed.
 
 ### [[The Corruption of Kalamathet]]
-*Quiet · Nation · Crises & Wars*
+*Dormant · Nation · Crises & Wars*
 
 The corrupted dragon Kalamathet has been killed twice: once in his nest in the desert, where the cure for Heliothrax was completed and Glassroot Grove saved, and again in a portal realm during the Guild's assault on the Vivisectionist. He had last been placed in the Labyrinth, and his ultimate fate was held to be unresolved. The Crimson Scale taken from his body vanished from Molly Quilhart's pack and is in unknown hands. Given his history, members of the Guild decline to treat his death as certain.
 
@@ -161,6 +161,16 @@ The sentient bell-construct called Knell has escaped the Arcanum. It was born wh
 
 Allan Willmer, a librarian of Lakebarrow, used magic books to trap the Guild's members and to afflict others, and the Guild first met him through an offer of books for its library. He is dead. The hag Madam Frump, with whom he had made a bargain, killed him when he nearly gave away her secrets. What she wanted from him is unknown, and the cursed books he wrote may not all be accounted for.
 
+### [[Footprints in the Ash]]
+*Active · Personal*
+
+The phoenix beneath Ash-Korrath is dead and its ashes are gone, but the matter is not closed. The creature had been bound by five circles until a party of smugglers broke them and drove crystals into its chest. Three more caged creatures are said to remain, in places no one knows. Mira Thornwell and Sehan disagree on whether they should be killed or resealed. Whoever employed the smugglers has not been found.
+
+### [[The Ironchisel Dwarves]]
+*Active · Personal*
+
+The Ironchisel clan is free after generations in bondage, but it is not yet safe. Thirty-two dwarves hold a blackstone keep beneath the mountains north of the Glass Fields, with no supplies to speak of and no road home. The Champions Guild promised to carry word of them to Kar Dromm. Rhanak Steelwind means to make that journey himself.
+
 ### [[The Ties that Bind]]
 *Active · Personal*
 
@@ -194,5 +204,6 @@ Journalist and smuggler Tumble La’bumble has been apprehended by the Champions
 
 ## Past digests
 
+- [[This Week in Eryndor 1026-11-21]]
 - [[This Week in Eryndor 1026-11-14]]
 - [[This Week in Eryndor 1026-11-07]]

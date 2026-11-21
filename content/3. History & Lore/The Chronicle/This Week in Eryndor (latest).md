@@ -5,27 +5,24 @@ tags:
   - digest
 ---
 
-> [!note] The newest weekly digest, for 14 Nov 1026. Earlier weeks: [[Current Stories#Past digests|past digests]].
+> [!note] The newest weekly digest, for 21 Nov 1026. Earlier weeks: [[Current Stories#Past digests|past digests]].
 
-# A caravan swindle exposed, a cursed turkey slain and a new champion in the Last Howl
+# Dwarves freed, a phoenix slain, and a magistrate dead in Ciliren
 
-Eryndor was quiet in the way it often is before something breaks. The Champions Guild spent the week on smaller matters: staged banditry, cursed beasts and a cave full of lost villagers.
+The Ironchisel dwarves are free but stranded far from Kar Dromm. Beneath Ash-Korrath a bound phoenix is dead, and someone is still breaking old seals.
 
 ## Major developments
 
-- The Champions Guild exposed the bandit attacks on Tomkin's caravans as a fraud staged by his own guards. Their leader, Zoren, surrendered and was handed over for arrest. [Quest record](https://championsguildrpg.com/questLogs/696)
-- Guild members slew a turkey abomination and its spawn in the Ciliren woods. Whatever cursed the creatures, and who stands behind it, remains unknown. [Quest record](https://championsguildrpg.com/questLogs/697)
-- Five members of the Guild entered a cave in Kastalshire and freed the villagers held there in a daze by an aboleth spawn, a psionic mage and fish-folk who served them. [Quest record](https://championsguildrpg.com/questLogs/698)
-- The Champions Guild apprehended the smuggler Tumble La’bumble, who knows of the Grand Bestiary and the orphanage ring that distributes Blue Petal. Mara escaped. ([[The Ties that Bind]]) [Quest record](https://championsguildrpg.com/questLogs/699)
-- A team of Guild members won the Last Howl's race through the maze, defeated its champion and spared them, and now hold the title themselves. [Quest record](https://championsguildrpg.com/questLogs/693)
+- The Champions Guild freed thirty-two Ironchisel dwarves from fire giant slavers and took the Emberheart from the forge beneath the mountains. ([[The Ironchisel Dwarves]]) [Quest record](https://championsguildrpg.com/questLogs/703)
+- The Guild killed the phoenix of Ash-Korrath, then learned that it was a bound creature and that three more remain caged. ([[Footprints in the Ash]]) [Quest record](https://championsguildrpg.com/questLogs/704)
+- In Ciliren the Guild killed Magistrate Belwyn Tarth and his guards and burned a warehouse once held by the Brotherhood of the Rat. [Quest record](https://championsguildrpg.com/questLogs/701)
+- The Guild destroyed four scarecrows loosed from a corn maze that had killed the people of the Briarwick farm. [Quest record](https://championsguildrpg.com/questLogs/702)
+- The Guild broke a fencing ring at Lockwood Vineyards and returned stolen goods to Lady Whitethorn. A magical guild behind the thefts has not been found. [Quest record](https://championsguildrpg.com/questLogs/700)
+- The Guild killed an Oblex that had taken the place of an archmage, and brought his apprentice home for Mr. Cuttles. [Quest record](https://championsguildrpg.com/questLogs/705)
 
 ## New threads
 
-- The Ties that Bind: Tumble La’bumble is in custody, and the trail leads toward the Grand Bestiary and a smuggling ring run through an orphanage. ([[The Ties that Bind]]) [Quest record](https://championsguildrpg.com/questLogs/699)
+- The Ironchisel Dwarves: a freed clan with no supplies and no road to Kar Dromm. ([[The Ironchisel Dwarves]])
+- Footprints in the Ash: the aftermath of the phoenix's death at Ash-Korrath. ([[Footprints in the Ash]])
 
-## Featured dispatches
-
-> “I still feel guilty as I make it home alive after another tough mission”
-> — Therion Grace ([quest record](https://championsguildrpg.com/questLogs/698))
-
-*Permanent link to this week: [[This Week in Eryndor 1026-11-14]]*
+*Permanent link to this week: [[This Week in Eryndor 1026-11-21]]*
