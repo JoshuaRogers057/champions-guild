@@ -1,15 +1,17 @@
 ---
 title: "Clan Glimveil's Foothold"
+aliases:
+  - "3. History & Lore/The Chronicle/Threads/Dormant/Clan Glimveil's Foothold"
 tags:
   - chronicle
   - thread
-  - status/dormant
+  - status/active
   - scale/nation
 chronicle-thread-id: 7
 ---
 
 <!-- chronicle:top:start -->
-> [!info] **Dormant** · Nation · Crises & Wars · last moved 31 Mar 1026
+> [!info] **Active** · Nation · Crises & Wars · last moved 26 Nov 1026
 
 ## Where it stands
 

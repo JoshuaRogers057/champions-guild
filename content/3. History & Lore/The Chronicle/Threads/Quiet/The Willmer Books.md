@@ -1,15 +1,17 @@
 ---
 title: "The Willmer Books"
+aliases:
+  - "3. History & Lore/The Chronicle/Threads/Active/The Willmer Books"
 tags:
   - chronicle
   - thread
-  - status/active
+  - status/quiet
   - scale/city
 chronicle-thread-id: 19
 ---
 
 <!-- chronicle:top:start -->
-> [!info] **Active** · City · Mysteries & Arcana · last moved 22 Oct 1026
+> [!info] **Quiet** · City · Mysteries & Arcana · last moved 22 Oct 1026
 
 ## Where it stands
 

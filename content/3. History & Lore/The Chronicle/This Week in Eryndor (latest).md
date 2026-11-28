@@ -5,24 +5,35 @@ tags:
   - digest
 ---
 
-> [!note] The newest weekly digest, for 21 Nov 1026. Earlier weeks: [[Current Stories#Past digests|past digests]].
+> [!note] The newest weekly digest, for 28 Nov 1026. Earlier weeks: [[Current Stories#Past digests|past digests]].
 
-# Dwarves freed, a phoenix slain, and a magistrate dead in Ciliren
+# A haunted estate, a drowned oasis, and a champion for the unicorn
 
-The Ironchisel dwarves are free but stranded far from Kar Dromm. Beneath Ash-Korrath a bound phoenix is dead, and someone is still breaking old seals.
+Someone is still unmaking the old seals of the elementals, and a second creature has now been found tainted. In Ciliren, a House of Wishes has lost its master, and a new estate in Frostford has begun to give up its secrets.
 
 ## Major developments
 
-- The Champions Guild freed thirty-two Ironchisel dwarves from fire giant slavers and took the Emberheart from the forge beneath the mountains. ([[The Ironchisel Dwarves]]) [Quest record](https://championsguildrpg.com/questLogs/703)
-- The Guild killed the phoenix of Ash-Korrath, then learned that it was a bound creature and that three more remain caged. ([[Footprints in the Ash]]) [Quest record](https://championsguildrpg.com/questLogs/704)
-- In Ciliren the Guild killed Magistrate Belwyn Tarth and his guards and burned a warehouse once held by the Brotherhood of the Rat. [Quest record](https://championsguildrpg.com/questLogs/701)
-- The Guild destroyed four scarecrows loosed from a corn maze that had killed the people of the Briarwick farm. [Quest record](https://championsguildrpg.com/questLogs/702)
-- The Guild broke a fencing ring at Lockwood Vineyards and returned stolen goods to Lady Whitethorn. A magical guild behind the thefts has not been found. [Quest record](https://championsguildrpg.com/questLogs/700)
-- The Guild killed an Oblex that had taken the place of an archmage, and brought his apprentice home for Mr. Cuttles. [Quest record](https://championsguildrpg.com/questLogs/705)
+- The Champions Guild surveyed the abandoned Raventree Estate in Frostford and found it ransacked, with fresh boot prints and a mirror whose reflection moved on its own. ([[Ashes of Inheritance]]) [Quest record](https://championsguildrpg.com/questLogs/706)
+- Guild members killed the black crab that had carried Bluerot and made Drowned of Wes Blacksteel and its other victims. The cure was made, and Colt retired from the Guild to live with his daughter Chari. [Quest record](https://championsguildrpg.com/questLogs/707)
+- The Guild resealed the Leviathan beneath a drowned oasis and relit the four pearls that bound it, after finding the same corrupting orbs that had tainted the phoenix. ([[Footprints in the Ash]]) [Quest record](https://championsguildrpg.com/questLogs/708)
+- Vax'ilya found and killed Roven Kest, the man who murdered her parents, in the stronghold of the Greymark Company. The Last Shadow, which had protected her as a child, was freed. [Quest record](https://championsguildrpg.com/questLogs/709)
+- The Guild saved the eggs of the topaz dragon Khorv from sea elves wearing the radiant star of Polaris, and one hatched. ([[The Smiles Gang]]) [Quest record](https://championsguildrpg.com/questLogs/710)
+- Beneath Ciliren the Guild slew Lord Veyrath, master of the House of Wishes. Sir Aldric Crownsilver was killed, and Sylvie was named champion of the celestial Arlith Brightmane. [Quest record](https://championsguildrpg.com/questLogs/711)
+
+## Escalations
+
+- Footprints in the Ash has grown to a matter for the whole nation: two elementals are now known to have been tampered with, and the Guild believes they feed a larger seal. ([[Footprints in the Ash]]) [Quest record](https://championsguildrpg.com/questLogs/708)
 
 ## New threads
 
-- The Ironchisel Dwarves: a freed clan with no supplies and no road to Kar Dromm. ([[The Ironchisel Dwarves]])
-- Footprints in the Ash: the aftermath of the phoenix's death at Ash-Korrath. ([[Footprints in the Ash]])
+- Ashes of Inheritance: a vanished household and an estate no one will enter at night. ([[Ashes of Inheritance]]) [Quest record](https://championsguildrpg.com/questLogs/706)
 
-*Permanent link to this week: [[This Week in Eryndor 1026-11-21]]*
+## Featured dispatches
+
+> “to give its people a reason to stay and to stop fearing what lies near Coldbrook”
+> — Mirjam ([quest record](https://championsguildrpg.com/questLogs/706))
+
+> “Why do i always find myself on these weird quests?”
+> — Suletta ([quest record](https://championsguildrpg.com/questLogs/711))
+
+*Permanent link to this week: [[This Week in Eryndor 1026-11-28]]*

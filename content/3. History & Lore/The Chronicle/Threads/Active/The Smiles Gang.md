@@ -2,22 +2,23 @@
 title: "The Smiles Gang"
 aliases:
   - "3. History & Lore/The Chronicle/Threads/Active/The Smiles Gang"
+  - "3. History & Lore/The Chronicle/Threads/Quiet/The Smiles Gang"
 tags:
   - chronicle
   - thread
-  - status/quiet
+  - status/active
   - scale/city
 chronicle-thread-id: 18
 ---
 
 <!-- chronicle:top:start -->
-> [!info] **Quiet** · City · Mysteries & Arcana · last moved 3 Oct 1026
+> [!info] **Active** · City · Mysteries & Arcana · last moved 22 Nov 1026
 
 ## Where it stands
 
-The Smiles Gang, a band of criminals dressed as clowns, has troubled Ciliren for more than a year, with ransom traps in the mountains, victims lured from the streets, and fencing for sea elves, all under the eye of a servant of Norebo. The Champions Guild has broken their schemes more than once, yet the gang's leader in the floating isles escaped through a portal, in ruins marked with the sign of Cyric that offered a trial of rebirth. The strange girl Nesser, kept in the gang's bunker, is unexplained. The Guild holds records of the guards the gang bribed and means to send members back to deal with them.
+The Smiles Gang, a band of criminals dressed as clowns, has troubled Ciliren for more than a year, with ransom traps in the mountains, victims lured from the streets, and fencing for sea elves, all under the eye of a servant of Norebo. The Champions Guild has broken their schemes more than once, yet the gang's leader in the floating isles escaped through a portal. The strange girl Nesser, kept in the gang's bunker, is unexplained. Sea elves have now been found attacking a topaz dragon's nest, and the attackers wore the radiant star the Guild links to Polaris. Why they wanted the eggs is unknown.
 
-**Latest development:** A second team in the floating isles defeated the fallen angel guarding the temple's trial of rebirth, though the gang's leader there remains at large.
+**Latest development:** The Champions Guild met sea elves who had been sent to take a topaz dragon's eggs, and learned that the attackers wore the sign of Polaris.
 
 ## Unanswered questions
 
@@ -101,6 +102,18 @@ A second team went up to the floating isles after the Smiles Gang and found more
 
 [Read the full quest record →](https://championsguildrpg.com/questLogs/665)
 <!-- /quest:665 -->
+
+### November 1026
+
+<!-- quest:710 -->
+**22 Nov 1026: The Ocean's Blessing**
+
+Suletta's mother asked the Champions Guild to look into a drunken sailor's tale of a dragon in the water. Guild members found a temple of Khorv, the Sunken Sun, a topaz dragon guarding his nest. They dealt with the sea elves sent to take the eggs, then found the eggs and saved them, and one hatched on the spot. Khorv said his attackers wore a radiant star, which the Guild connected to Polaris.
+
+*Guild members present:* [Suletta](https://championsguildrpg.com/characters/430/backstory) · [Kael Bloodwake](https://championsguildrpg.com/characters/436/backstory) · [Kaya Sunwalker](https://championsguildrpg.com/characters/405/backstory) · [G'Kar](https://championsguildrpg.com/characters/431/backstory) · [Chaoxoid](https://championsguildrpg.com/characters/376/backstory) · [Dr. Emrys](https://championsguildrpg.com/characters/507/backstory)
+
+[Read the full quest record →](https://championsguildrpg.com/questLogs/710)
+<!-- /quest:710 -->
 <!-- chronicle:timeline:end -->
 
 <!-- chronicle:lists:start -->
@@ -154,6 +167,11 @@ A second team went up to the floating isles after the Smiles Gang and found more
 - [Kaya Sunwalker](https://championsguildrpg.com/characters/405/backstory)
 - [Donder Stormbringer](https://championsguildrpg.com/characters/195/backstory)
 - [Therion Grace](https://championsguildrpg.com/characters/476/backstory)
+- [Suletta](https://championsguildrpg.com/characters/430/backstory)
+- [Kael Bloodwake](https://championsguildrpg.com/characters/436/backstory)
+- [G'Kar](https://championsguildrpg.com/characters/431/backstory)
+- [Chaoxoid](https://championsguildrpg.com/characters/376/backstory)
+- [Dr. Emrys](https://championsguildrpg.com/characters/507/backstory)
 
 ## Connected threads
 

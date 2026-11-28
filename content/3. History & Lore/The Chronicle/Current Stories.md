@@ -58,6 +58,11 @@ Criminal organisations across Eryndor are growing more organised, wealthy and po
 
 Airships are rapidly changing military and economic power across Eryndor. The Drakmir Dominion, Talvereth and Lexovar already own one or more, while Kastalshire, Sylvandar and the Forged Sands are close to fielding their own. The Guild has sailed in them itself, and has been hired to feed the trade: it gathered silk for airship sails in canyons on the border of the Drakmir Dominion and the Forged Sands, and recovered a compass built to work aboard an airship from thieves who meant to sell it to the Redmarch Coalition. In March a first airship, nearly finished in a Thalenmark warehouse, was taken in a raid that killed every worker on the site, and no one claimed it.
 
+### [[Clan Glimveil's Foothold]]
+*Active · Nation · Crises & Wars*
+
+Rurik Grimveil's Clan Glimveil, a small goliath clan of the far northern tundra that was once always one bad winter from extinction, now holds Castle Kelgor, said to lie in far eastern Kastalshire. Lord Elric Halister, its former ruler, was killed by members of the Guild who entered as traders in March, and the castle's plans and a hidden tunnel route were given to Rurik. The stronghold gives Thundrakar's goliaths a fortified foothold for raids into Kastalshire. The Crown is unlikely to tolerate the incursion for long, and a major Kastalshire response is expected, though none is yet known. The Guild's standing with Rurik, built over three missions, remains good.
+
 ### [[Kar Dromm in Crisis]]
 *Ongoing · Nation · Crises & Wars*
 
@@ -108,11 +113,6 @@ The Crown's increasingly centralized rail system and political control are provo
 
 Foreign nations increasingly want permanent access to the Scar's resources and strategic position, and the Genasi keep resisting attempts to turn trade agreements into footholds. In the spring the Champions Guild escorting two Kalashtar to the Skywake Festival reached the Scar just as an elemental crystal was stolen from Vaelor. The thieves proved to be the Kalashtar themselves, and the Guild turned them in. The crystal was put back, but it did not repair the damage: the floating islands kept destabilizing, and others began to show the same signs. No one yet understands what is stirring in the Scar's elemental currents.
 
-### [[Clan Glimveil's Foothold]]
-*Dormant · Nation · Crises & Wars*
-
-Rurik Grimveil's Clan Glimveil, a small goliath clan of the far northern tundra that was once always one bad winter from extinction, now holds Castle Kelgor, said to lie in far eastern Kastalshire. Lord Elric Halister, its former ruler, was killed by members of the Guild who entered as traders in March, and the castle's plans and a hidden tunnel route were given to Rurik. The stronghold gives Thundrakar's goliaths a fortified foothold for raids into Kastalshire. The Crown is unlikely to tolerate the incursion for long, and a major Kastalshire response is expected, though none is yet known. The Guild's standing with Rurik, built over three missions, remains good.
-
 ### [[The Stone Accord]]
 *Dormant · Nation · Crises & Wars*
 
@@ -137,6 +137,11 @@ The great wars are over, but Eryndor is not truly at peace. Old grudges, new wea
 
 Awakenings of the mysterious Old Blood are becoming more frequent throughout Eryndor. No one yet understands why. Those who awaken are said to carry a mark and a cost that cannot be avoided or lessened. No Guild quest bears on the cause.
 
+### [[Footprints in the Ash]]
+*Active · Nation*
+
+The phoenix beneath Ash-Korrath is dead, and a second elemental has now been found tainted. The Leviathan beneath the Scar of Vaelor's drowned oasis was woken by corrupting orbs set beside its pearls. The Champions Guild destroyed the orbs and relit the pearls, and the creature sleeps again. The sabotage looks like the work of one patient person who understands the Scar's elemental magic. Most of the Leviathan's power was being drawn away, as the phoenix's was, and Guild members believe the four elementals feed a seal or lock that someone is taking apart. Two sites remain, and both may already have been tampered with.
+
 ### [[Lexovar's Hidden War]]
 *Ongoing · Nation · Intrigue & Crime*
 
@@ -156,15 +161,15 @@ The sentient bell-construct called Knell has escaped the Arcanum. It was born wh
 
 *Debts, rescues, rivals and old wounds: the stories the Guild's members carry.*
 
-### [[The Willmer Books]]
+### [[The Smiles Gang]]
 *Active · City · Mysteries & Arcana*
 
-Allan Willmer, a librarian of Lakebarrow, used magic books to trap the Guild's members and to afflict others, and the Guild first met him through an offer of books for its library. He is dead. The hag Madam Frump, with whom he had made a bargain, killed him when he nearly gave away her secrets. What she wanted from him is unknown, and the cursed books he wrote may not all be accounted for.
+The Smiles Gang, a band of criminals dressed as clowns, has troubled Ciliren for more than a year, with ransom traps in the mountains, victims lured from the streets, and fencing for sea elves, all under the eye of a servant of Norebo. The Champions Guild has broken their schemes more than once, yet the gang's leader in the floating isles escaped through a portal. The strange girl Nesser, kept in the gang's bunker, is unexplained. Sea elves have now been found attacking a topaz dragon's nest, and the attackers wore the radiant star the Guild links to Polaris. Why they wanted the eggs is unknown.
 
-### [[Footprints in the Ash]]
+### [[Ashes of Inheritance]]
 *Active · Personal*
 
-The phoenix beneath Ash-Korrath is dead and its ashes are gone, but the matter is not closed. The creature had been bound by five circles until a party of smugglers broke them and drove crystals into its chest. Three more caged creatures are said to remain, in places no one knows. Mira Thornwell and Sehan disagree on whether they should be killed or resealed. Whoever employed the smugglers has not been found.
+Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them, and no one who goes in is said to come out. The Champions Guild found the manor ransacked and the grounds empty of life. Boot prints less than a day old lead to the house, and a dressing mirror there moved its reflection of its own accord. Why the household vanished, and who walks the estate now, is not known.
 
 ### [[The Ironchisel Dwarves]]
 *Active · Personal*
@@ -178,7 +183,7 @@ Journalist and smuggler Tumble La’bumble has been apprehended by the Champions
 
 #### Quiet and lingering
 
-- [[The Smiles Gang]] (Quiet): A second team in the floating isles defeated the fallen angel guarding the temple's trial of rebirth, though the gang's leader there remains at large.
+- [[The Willmer Books]] (Quiet): In a fairy mound near Lakebarrow, Madam Frump killed Allan Willmer for nearly spilling her secrets.
 - [[The Dusk Queen's Shattered Soul]] (Quiet): The shards of the Dusk Queen's soul were delivered to the Oakspire Enclave just ahead of the Queen's pursuit, and the Enclave demanded Synthia's return.
 - [[Lord Olsino's Plague]] (Dormant): The Guild slew the vampires, freed their captives, and learned that Lord Olsino funded the work, setting their sights on his manor.
 - [[Old Marnie and the Stolen Children]] (Dormant): At her cottage the Guild defeated the Arch Hag Marnie, but her daughters escaped and several orphanage children, Sasha among them, remain missing.
@@ -204,6 +209,7 @@ Journalist and smuggler Tumble La’bumble has been apprehended by the Champions
 
 ## Past digests
 
+- [[This Week in Eryndor 1026-11-28]]
 - [[This Week in Eryndor 1026-11-21]]
 - [[This Week in Eryndor 1026-11-14]]
 - [[This Week in Eryndor 1026-11-07]]
