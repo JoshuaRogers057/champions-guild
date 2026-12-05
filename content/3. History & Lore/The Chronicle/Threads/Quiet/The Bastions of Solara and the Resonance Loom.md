@@ -2,16 +2,17 @@
 title: "The Bastions of Solara and the Resonance Loom"
 aliases:
   - "3. History & Lore/The Chronicle/Threads/Quiet/The Bastions of Solara and the Resonance Loom"
+  - "3. History & Lore/The Chronicle/Threads/Active/The Bastions of Solara and the Resonance Loom"
 tags:
   - chronicle
   - thread
-  - status/active
+  - status/quiet
   - scale/nation
 chronicle-thread-id: 17
 ---
 
 <!-- chronicle:top:start -->
-> [!info] **Active** · Nation · Crises & Wars · last moved 5 Nov 1026
+> [!info] **Quiet** · Nation · Crises & Wars · last moved 5 Nov 1026
 
 ## Where it stands
 

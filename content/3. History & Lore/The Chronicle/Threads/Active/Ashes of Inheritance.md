@@ -9,13 +9,13 @@ chronicle-thread-id: 52
 ---
 
 <!-- chronicle:top:start -->
-> [!info] **Active** · Personal · last moved 21 Nov 1026
+> [!info] **Active** · Personal · last moved 1 Dec 1026
 
 ## Where it stands
 
-Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them, and no one who goes in is said to come out. The Champions Guild found the manor ransacked and the grounds empty of life. Boot prints less than a day old lead to the house, and a dressing mirror there moved its reflection of its own accord. Why the household vanished, and who walks the estate now, is not known.
+Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them, and no one who goes in is said to come out. The Champions Guild found the manor ransacked and the grounds empty of life, with a dressing mirror that moved its reflection of its own accord. Deeper inside, the ruined library's books rose and attacked until they were burned, and wights that move with clear intelligence now patrol the house by night. The Guild found black crystals, a statuette of a mummified king and a torn journal page on planar binding and portals, whose sigils resemble the runes on the broken mirror but are not the same. Why the household vanished, and who or what walks the estate now, is not known.
 
-**Latest development:** The Champions Guild reached Raventree Estate at dusk, found it derelict and ransacked, and carried away a mirror whose reflection moved on its own.
+**Latest development:** The Guild burned the library's animated books, destroyed a patrol of wights and found a journal page on planar binding whose sigils echo the runes on the mirror.
 
 <!-- chronicle:top:end -->
 
@@ -35,6 +35,18 @@ Byscilla Corvinarus-Danos asked the Champions Guild to survey Raventree Estate, 
 
 [Read the full quest record →](https://championsguildrpg.com/questLogs/706)
 <!-- /quest:706 -->
+
+<!-- quest:712 -->
+**24 Nov 1026: Ashes of Inheritance: Part 2**
+
+Five members of the Champions Guild went on from the mirror rooms into the manor's ruined library, where the rotted books rose in swarms and attacked. Two of the Guild were struck down more than once before fire destroyed the swarms. Searching on, they found three scrolls in a sealed case, a torn journal page on planar binding and a statuette of a mummified king, then fought the intelligent wights that haunt the manor by night.
+
+*Guild members present:* [Mirjam](https://championsguildrpg.com/characters/444/backstory) · [Anise](https://championsguildrpg.com/characters/466/backstory) · [Ember](https://championsguildrpg.com/characters/521/backstory) · [Ivankor Scalebound](https://championsguildrpg.com/characters/296/backstory) · [Presto](https://championsguildrpg.com/characters/523/backstory)
+
+*Featured dispatch:* “The manor continues to be a rather unpleasant place to explore.” (Mirjam)
+
+[Read the full quest record →](https://championsguildrpg.com/questLogs/712)
+<!-- /quest:712 -->
 <!-- chronicle:timeline:end -->
 
 <!-- chronicle:lists:start -->

@@ -15,9 +15,9 @@ chronicle-thread-id: 7
 
 ## Where it stands
 
-Rurik Grimveil's Clan Glimveil, a small goliath clan of the far northern tundra that was once always one bad winter from extinction, now holds Castle Kelgor, said to lie in far eastern Kastalshire. Lord Elric Halister, its former ruler, was killed by members of the Guild who entered as traders in March, and the castle's plans and a hidden tunnel route were given to Rurik. The stronghold gives Thundrakar's goliaths a fortified foothold for raids into Kastalshire. The Crown is unlikely to tolerate the incursion for long, and a major Kastalshire response is expected, though none is yet known. The Guild's standing with Rurik, built over three missions, remains good.
+Rurik Grimveil's Clan Glimveil, a small goliath clan of the far northern tundra that was once always one bad winter from extinction, now holds Castle Kelgor, said to lie in far eastern Kastalshire. Lord Elric Halister, its former ruler, was killed by members of the Guild who entered as traders in March, and the castle's plans and a hidden tunnel route were given to Rurik. The stronghold gives Thundrakar's goliaths a fortified foothold for raids into Kastalshire. The Crown is unlikely to tolerate the incursion for long, and a major Kastalshire response is expected, though none is yet known. The Guild's standing with Rurik, built over three missions, remains good. In November the Champions Guild was sent after a dragon's hoard and settled the matter peacefully with two giants, Varkhul and Hrothgar, who may want to hire the Guild again. Known only within the Guild: the dragon was Sevroth de Falis, a banker, who gave up violence long ago.
 
-**Latest development:** In March, members of the Guild infiltrated Castle Kelgor, killed Lord Elric Halister, and delivered the castle's plans to Rurik.
+**Latest development:** The Guild recovered a dragon's hoard without a final fight, and swore to keep the dragon's secret.
 
 ## Unanswered questions
 
@@ -71,6 +71,18 @@ Five members of the Guild entered Castle Kelgor as traders bringing food in a ti
 
 [Read the full quest record →](https://championsguildrpg.com/questLogs/408)
 <!-- /quest:408 -->
+
+### November 1026
+
+<!-- quest:713 -->
+**26 Nov 1026: The Treasure**
+
+The Champions Guild fought its way past giants to a dragon's hoard, and found two more, Varkhul of fire and Hrothgar of frost, waiting there. Both chose to talk and settled peacefully with the Guild, and said they might want to hire it in future. Known only within the Guild: Sevroth de Falis, a banker, proved to be the dragon whose hoard they had been sent to recover. He had given up violence long ago, and the Guild swore to keep his secret.
+
+*Guild members present:* [Conri](https://championsguildrpg.com/characters/455/backstory) · [Chaoxoid](https://championsguildrpg.com/characters/376/backstory) · [G'Kar](https://championsguildrpg.com/characters/431/backstory) · [Dr. Emrys](https://championsguildrpg.com/characters/507/backstory) · [Vash](https://championsguildrpg.com/characters/206/backstory)
+
+[Read the full quest record →](https://championsguildrpg.com/questLogs/713)
+<!-- /quest:713 -->
 <!-- chronicle:timeline:end -->
 
 <!-- chronicle:lists:start -->
@@ -113,6 +125,10 @@ Five members of the Guild entered Castle Kelgor as traders bringing food in a ti
 - [Rhogar](https://championsguildrpg.com/characters/262/backstory)
 - [Vash](https://championsguildrpg.com/characters/206/backstory)
 - [Davian Stone](https://championsguildrpg.com/characters/181/backstory)
+- [Conri](https://championsguildrpg.com/characters/455/backstory)
+- [Chaoxoid](https://championsguildrpg.com/characters/376/backstory)
+- [G'Kar](https://championsguildrpg.com/characters/431/backstory)
+- [Dr. Emrys](https://championsguildrpg.com/characters/507/backstory)
 
 ## Connected threads
 

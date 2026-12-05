@@ -5,35 +5,36 @@ tags:
   - digest
 ---
 
-> [!note] The newest weekly digest, for 28 Nov 1026. Earlier weeks: [[Current Stories#Past digests|past digests]].
+> [!note] The newest weekly digest, for 5 Dec 1026. Earlier weeks: [[Current Stories#Past digests|past digests]].
 
-# A haunted estate, a drowned oasis, and a champion for the unicorn
+# Wights in the Raventree Manor, and a Vow at Sune's Temple
 
-Someone is still unmaking the old seals of the elementals, and a second creature has now been found tainted. In Ciliren, a House of Wishes has lost its master, and a new estate in Frostford has begun to give up its secrets.
+The Champions Guild spent the week in a haunted manor in Frostford, at a temple of Sune in Kastalshire and, for one unlucky group, in the Abyss. Old business stirred as well: Clan Glimveil's Foothold moved for the first time in months, and Dark Knight's hunt for Jester Bane found a new trail.
 
 ## Major developments
 
-- The Champions Guild surveyed the abandoned Raventree Estate in Frostford and found it ransacked, with fresh boot prints and a mirror whose reflection moved on its own. ([[Ashes of Inheritance]]) [Quest record](https://championsguildrpg.com/questLogs/706)
-- Guild members killed the black crab that had carried Bluerot and made Drowned of Wes Blacksteel and its other victims. The cure was made, and Colt retired from the Guild to live with his daughter Chari. [Quest record](https://championsguildrpg.com/questLogs/707)
-- The Guild resealed the Leviathan beneath a drowned oasis and relit the four pearls that bound it, after finding the same corrupting orbs that had tainted the phoenix. ([[Footprints in the Ash]]) [Quest record](https://championsguildrpg.com/questLogs/708)
-- Vax'ilya found and killed Roven Kest, the man who murdered her parents, in the stronghold of the Greymark Company. The Last Shadow, which had protected her as a child, was freed. [Quest record](https://championsguildrpg.com/questLogs/709)
-- The Guild saved the eggs of the topaz dragon Khorv from sea elves wearing the radiant star of Polaris, and one hatched. ([[The Smiles Gang]]) [Quest record](https://championsguildrpg.com/questLogs/710)
-- Beneath Ciliren the Guild slew Lord Veyrath, master of the House of Wishes. Sir Aldric Crownsilver was killed, and Sylvie was named champion of the celestial Arlith Brightmane. [Quest record](https://championsguildrpg.com/questLogs/711)
+- Five members of the Champions Guild burned a library's worth of animated books in the Raventree manor, then destroyed a patrol of wights. They found a torn journal page on planar binding whose sigils echo the runes on the broken mirror. ([[Ashes of Inheritance]]) [Quest record](https://championsguildrpg.com/questLogs/712)
+- Sune accepted Valdrin's request to undertake the Vow of the Ancient Heartfire, a trial not held in over two centuries. The Guild agreed to face the three trials with him. ([[Sune's Knght]]) [Quest record](https://championsguildrpg.com/questLogs/717)
+- The Guild recovered a dragon's hoard and settled peacefully with two giants, Varkhul and Hrothgar, who may want to hire the Guild again. ([[Clan Glimveil's Foothold]]) [Quest record](https://championsguildrpg.com/questLogs/713)
+- A band of clowns stealing women along a trading route had also laid a trap for Dark Knight. The Guild stopped them and found a letter naming Jester Bane's possible next location. ([[A Deadly Designer Plan]]) [Quest record](https://championsguildrpg.com/questLogs/720)
+- Six members of the Champions Guild fought through a Sharran stronghold and defeated the priestess Vaneira, whose body was taken to the temple of Lathander. [Quest record](https://championsguildrpg.com/questLogs/715)
+- Smaller jobs went well. Guild members found three rare ingredients for the Mist Rise Sanctuary, rescued Seraphina from the fire giant brewer Mr. Red in the Abyss, and stopped a cult in a graveyard while under the influence of a friend's tea.
 
-## Escalations
+## Threads stirring
 
-- Footprints in the Ash has grown to a matter for the whole nation: two elementals are now known to have been tampered with, and the Guild believes they feed a larger seal. ([[Footprints in the Ash]]) [Quest record](https://championsguildrpg.com/questLogs/708)
+- Clan Glimveil's Foothold moves again after seven months, with the Guild's dealings with two giants of the north. ([[Clan Glimveil's Foothold]]) [Quest record](https://championsguildrpg.com/questLogs/713)
 
 ## New threads
 
-- Ashes of Inheritance: a vanished household and an estate no one will enter at night. ([[Ashes of Inheritance]]) [Quest record](https://championsguildrpg.com/questLogs/706)
+- Sune's Knght: Valdrin's vow and the three trials of Sune. ([[Sune's Knght]]) [Quest record](https://championsguildrpg.com/questLogs/717)
+- A Deadly Designer Plan: Dark Knight closes on Jester Bane. ([[A Deadly Designer Plan]]) [Quest record](https://championsguildrpg.com/questLogs/720)
 
 ## Featured dispatches
 
-> “to give its people a reason to stay and to stop fearing what lies near Coldbrook”
-> — Mirjam ([quest record](https://championsguildrpg.com/questLogs/706))
+> “The manor continues to be a rather unpleasant place to explore.”
+> — Mirjam ([quest record](https://championsguildrpg.com/questLogs/712))
 
-> “Why do i always find myself on these weird quests?”
-> — Suletta ([quest record](https://championsguildrpg.com/questLogs/711))
+> “The Champions Guild is certainly a blast.”
+> — Tygan ([quest record](https://championsguildrpg.com/questLogs/714))
 
-*Permanent link to this week: [[This Week in Eryndor 1026-11-28]]*
+*Permanent link to this week: [[This Week in Eryndor 1026-12-05]]*

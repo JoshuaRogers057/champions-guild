@@ -61,22 +61,12 @@ Airships are rapidly changing military and economic power across Eryndor. The Dr
 ### [[Clan Glimveil's Foothold]]
 *Active · Nation · Crises & Wars*
 
-Rurik Grimveil's Clan Glimveil, a small goliath clan of the far northern tundra that was once always one bad winter from extinction, now holds Castle Kelgor, said to lie in far eastern Kastalshire. Lord Elric Halister, its former ruler, was killed by members of the Guild who entered as traders in March, and the castle's plans and a hidden tunnel route were given to Rurik. The stronghold gives Thundrakar's goliaths a fortified foothold for raids into Kastalshire. The Crown is unlikely to tolerate the incursion for long, and a major Kastalshire response is expected, though none is yet known. The Guild's standing with Rurik, built over three missions, remains good.
+Rurik Grimveil's Clan Glimveil, a small goliath clan of the far northern tundra that was once always one bad winter from extinction, now holds Castle Kelgor, said to lie in far eastern Kastalshire. Lord Elric Halister, its former ruler, was killed by members of the Guild who entered as traders in March, and the castle's plans and a hidden tunnel route were given to Rurik. The stronghold gives Thundrakar's goliaths a fortified foothold for raids into Kastalshire. The Crown is unlikely to tolerate the incursion for long, and a major Kastalshire response is expected, though none is yet known. The Guild's standing with Rurik, built over three missions, remains good. In November the Champions Guild was sent after a dragon's hoard and settled the matter peacefully with two giants, Varkhul and Hrothgar, who may want to hire the Guild again. Known only within the Guild: the dragon was Sevroth de Falis, a banker, who gave up violence long ago.
 
 ### [[Kar Dromm in Crisis]]
 *Ongoing · Nation · Crises & Wars*
 
 Assassinations, vacant clan seats, unresolved succession struggles and disputes over the dwarves' right to ancient masterworks have created growing instability throughout Kar Dromm. No single crisis has broken the nation, but several are beginning to overlap. Guild envoys to Thumdar found the road ambushed and Stonegate Hold missing its trade ledger and pass-seal, stolen by Rok Rot smugglers who had help from inside. Earlier, in the autumn of 1025, dwarven mercenaries of the Rok Rot company told the Guild that a pale prophet was rallying clan after clan and stirring trouble. No one is known to have found the prophet.
-
-### [[Polaris in Thundrakar]]
-*Active · Nation · Intrigue & Crime*
-
-Polaris is an arcane order the Guild has met in dungeons, on the tundra, at sea and across the gate to the Abyss, always at work on fragments, souls or fiends. Over a year the Guild has thwarted it again and again and earned the respect of several goliath clans. In November, Clan Frostbane sent the Champions Guild into ruins uncovered by the Frost Giants' activity. Beneath them lay a century-old goliath laboratory, where runes were carved into captured beasts. The Guild destroyed the work and kept only a copy of the notes. Drogath Stormvein will not rule Thundrakar forever, and uncertainty surrounds what comes after him. Polaris continues to operate, and its purpose remains unknown.
-
-### [[The Bastions of Solara and the Resonance Loom]]
-*Active · Nation · Crises & Wars*
-
-Resentment toward Solara's entrenched elite is growing among merchants, veterans and poorer citizens, and groups such as the Ashwings and the Sunbroken challenge the state's authority. Archbishop Boel's conspiracy to steal the materials of Starforged arms ended with his execution, but Lord Varos Neightreign and the elven woman Faelassa escaped, and Lieutenant Rahmiel has sworn that Varos will answer for it. The Night Lady's school in Auris Prime has been broken but not ended, since some of its pupils refused to leave. The Ashwing Cinder-Marshal Sariel Veyne, Rahmiel's oathbrother, had copied two of the three oath-seals for the Resonance Loom, a device meant to suppress the will of whole crowds, and about forty children vanished the night he began its last anchor. Airships are also beginning to undermine Solara's historic control of the mountain passes and overland trade. Away from the Starforges, four members of the Champions Guild spent a night at the Salty Maiden in Kastalshire, where one of them bought information on a temple of Sune and the Sharran sect he is hunting.
 
 ### [[The First Arbiter]]
 *Ongoing · Nation · Intrigue & Crime*
@@ -112,6 +102,16 @@ The Crown's increasingly centralized rail system and political control are provo
 *Ongoing · City · Mysteries & Arcana*
 
 Foreign nations increasingly want permanent access to the Scar's resources and strategic position, and the Genasi keep resisting attempts to turn trade agreements into footholds. In the spring the Champions Guild escorting two Kalashtar to the Skywake Festival reached the Scar just as an elemental crystal was stolen from Vaelor. The thieves proved to be the Kalashtar themselves, and the Guild turned them in. The crystal was put back, but it did not repair the damage: the floating islands kept destabilizing, and others began to show the same signs. No one yet understands what is stirring in the Scar's elemental currents.
+
+### [[Polaris in Thundrakar]]
+*Quiet · Nation · Intrigue & Crime*
+
+Polaris is an arcane order the Guild has met in dungeons, on the tundra, at sea and across the gate to the Abyss, always at work on fragments, souls or fiends. Over a year the Guild has thwarted it again and again and earned the respect of several goliath clans. In November, Clan Frostbane sent the Champions Guild into ruins uncovered by the Frost Giants' activity. Beneath them lay a century-old goliath laboratory, where runes were carved into captured beasts. The Guild destroyed the work and kept only a copy of the notes. Drogath Stormvein will not rule Thundrakar forever, and uncertainty surrounds what comes after him. Polaris continues to operate, and its purpose remains unknown.
+
+### [[The Bastions of Solara and the Resonance Loom]]
+*Quiet · Nation · Crises & Wars*
+
+Resentment toward Solara's entrenched elite is growing among merchants, veterans and poorer citizens, and groups such as the Ashwings and the Sunbroken challenge the state's authority. Archbishop Boel's conspiracy to steal the materials of Starforged arms ended with his execution, but Lord Varos Neightreign and the elven woman Faelassa escaped, and Lieutenant Rahmiel has sworn that Varos will answer for it. The Night Lady's school in Auris Prime has been broken but not ended, since some of its pupils refused to leave. The Ashwing Cinder-Marshal Sariel Veyne, Rahmiel's oathbrother, had copied two of the three oath-seals for the Resonance Loom, a device meant to suppress the will of whole crowds, and about forty children vanished the night he began its last anchor. Airships are also beginning to undermine Solara's historic control of the mountain passes and overland trade. Away from the Starforges, four members of the Champions Guild spent a night at the Salty Maiden in Kastalshire, where one of them bought information on a temple of Sune and the Sharran sect he is hunting.
 
 ### [[The Stone Accord]]
 *Dormant · Nation · Crises & Wars*
@@ -166,10 +166,20 @@ The sentient bell-construct called Knell has escaped the Arcanum. It was born wh
 
 The Smiles Gang, a band of criminals dressed as clowns, has troubled Ciliren for more than a year, with ransom traps in the mountains, victims lured from the streets, and fencing for sea elves, all under the eye of a servant of Norebo. The Champions Guild has broken their schemes more than once, yet the gang's leader in the floating isles escaped through a portal. The strange girl Nesser, kept in the gang's bunker, is unexplained. Sea elves have now been found attacking a topaz dragon's nest, and the attackers wore the radiant star the Guild links to Polaris. Why they wanted the eggs is unknown.
 
+### [[A Deadly Designer Plan]]
+*Active · Personal*
+
+Dark Knight is searching for Jester Bane, a member of the Guild of Blades and the one tied to the murder of his family. His search has drawn notice: clowns who were stealing young women along a trading route had also set a trap meant to end it. The Champions Guild stopped the attacks and found a letter naming a possible next place to look for Jester Bane. Where it leads is not yet known.
+
 ### [[Ashes of Inheritance]]
 *Active · Personal*
 
-Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them, and no one who goes in is said to come out. The Champions Guild found the manor ransacked and the grounds empty of life. Boot prints less than a day old lead to the house, and a dressing mirror there moved its reflection of its own accord. Why the household vanished, and who walks the estate now, is not known.
+Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them, and no one who goes in is said to come out. The Champions Guild found the manor ransacked and the grounds empty of life, with a dressing mirror that moved its reflection of its own accord. Deeper inside, the ruined library's books rose and attacked until they were burned, and wights that move with clear intelligence now patrol the house by night. The Guild found black crystals, a statuette of a mummified king and a torn journal page on planar binding and portals, whose sigils resemble the runes on the broken mirror but are not the same. Why the household vanished, and who or what walks the estate now, is not known.
+
+### [[Sune's Knght]]
+*Active · Personal*
+
+Valdrin of the Champions Guild asked to undertake the Vow of the Ancient Heartfire, and Sune has accepted. High Priestess Anya told the Guild's members that no one has stood this trial in more than two centuries. They learned of its dangers and the fate of those who tried it before, and agreed to face the three trials together. On the voyage to Kastalshire the Guild's ship was attacked by a Leviathan of unusual size, which escaped; its blood glowed blue-green, and its behaviour suggests something is wrong in the waters nearby.
 
 ### [[The Ironchisel Dwarves]]
 *Active · Personal*
@@ -209,6 +219,7 @@ Journalist and smuggler Tumble La’bumble has been apprehended by the Champions
 
 ## Past digests
 
+- [[This Week in Eryndor 1026-12-05]]
 - [[This Week in Eryndor 1026-11-28]]
 - [[This Week in Eryndor 1026-11-21]]
 - [[This Week in Eryndor 1026-11-14]]

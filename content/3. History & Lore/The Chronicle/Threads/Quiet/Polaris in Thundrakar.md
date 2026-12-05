@@ -1,15 +1,17 @@
 ---
 title: "Polaris in Thundrakar"
+aliases:
+  - "3. History & Lore/The Chronicle/Threads/Active/Polaris in Thundrakar"
 tags:
   - chronicle
   - thread
-  - status/active
+  - status/quiet
   - scale/nation
 chronicle-thread-id: 6
 ---
 
 <!-- chronicle:top:start -->
-> [!info] **Active** · Nation · Intrigue & Crime · last moved 5 Nov 1026
+> [!info] **Quiet** · Nation · Intrigue & Crime · last moved 5 Nov 1026
 
 ## Where it stands
 
