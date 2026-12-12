@@ -13,9 +13,9 @@ chronicle-thread-id: 52
 
 ## Where it stands
 
-Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them, and no one who goes in is said to come out. The Champions Guild found the manor ransacked and the grounds empty of life, with a dressing mirror that moved its reflection of its own accord. Deeper inside, the ruined library's books rose and attacked until they were burned, and wights that move with clear intelligence now patrol the house by night. The Guild found black crystals, a statuette of a mummified king and a torn journal page on planar binding and portals, whose sigils resemble the runes on the broken mirror but are not the same. Why the household vanished, and who or what walks the estate now, is not known.
+Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them. The Champions Guild found the manor ransacked, with a mirror that moved its reflection of its own accord, a library whose books rose to attack, and wights that patrol the grounds and appear to be based in the vine-covered groundskeeper's cottage. Byscilla told the Guild what she knew of her family: a beloved grandmother, a mother who left for the memorial party, a cruel uncle named Kryn and his vanished wife Vivesna. Inside the manor the Guild found a guest book whose last entries are twenty-four years old, and the ghosts of a household still keeping its memorial party. They laid the ballroom's dancers to rest and the guest Perius Anmater faded in peace. Why the household vanished, and what waits on the upper floors, is not known.
 
-**Latest development:** The Guild burned the library's animated books, destroyed a patrol of wights and found a journal page on planar binding whose sigils echo the runes on the mirror.
+**Latest development:** The Guild entered the manor by the front door, met the ghost of the guest Perius Anmater, and laid the ballroom's dancers to rest.
 
 <!-- chronicle:top:end -->
 
@@ -47,6 +47,18 @@ Five members of the Champions Guild went on from the mirror rooms into the manor
 
 [Read the full quest record →](https://championsguildrpg.com/questLogs/712)
 <!-- /quest:712 -->
+
+### December 1026
+
+<!-- quest:721 -->
+**1 Dec 1026: Ashes of Inheritance: Part 3**
+
+Five members of the Champions Guild withdrew from the groundskeeper's cottage when wights struck through the vines, and the wights did not pursue. After a day in the village, they learned from Byscilla the history of her family, and then entered the manor by its front door. In the foyer they found a guest book last signed twenty-four years ago. In the ballroom they destroyed a jeering spirit and laid its dancing ghosts to rest, and the masked guest Perius Anmater faded away, apparently at peace.
+
+*Guild members present:* [Mirjam](https://championsguildrpg.com/characters/444/backstory) · [Anise](https://championsguildrpg.com/characters/466/backstory) · [Ember](https://championsguildrpg.com/characters/521/backstory) · [Ivankor Scalebound](https://championsguildrpg.com/characters/296/backstory) · [Presto](https://championsguildrpg.com/characters/523/backstory)
+
+[Read the full quest record →](https://championsguildrpg.com/questLogs/721)
+<!-- /quest:721 -->
 <!-- chronicle:timeline:end -->
 
 <!-- chronicle:lists:start -->

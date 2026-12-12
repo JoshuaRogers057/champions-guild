@@ -174,7 +174,7 @@ Dark Knight is searching for Jester Bane, a member of the Guild of Blades and th
 ### [[Ashes of Inheritance]]
 *Active · Personal*
 
-Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them, and no one who goes in is said to come out. The Champions Guild found the manor ransacked and the grounds empty of life, with a dressing mirror that moved its reflection of its own accord. Deeper inside, the ruined library's books rose and attacked until they were burned, and wights that move with clear intelligence now patrol the house by night. The Guild found black crystals, a statuette of a mummified king and a torn journal page on planar binding and portals, whose sigils resemble the runes on the broken mirror but are not the same. Why the household vanished, and who or what walks the estate now, is not known.
+Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them. The Champions Guild found the manor ransacked, with a mirror that moved its reflection of its own accord, a library whose books rose to attack, and wights that patrol the grounds and appear to be based in the vine-covered groundskeeper's cottage. Byscilla told the Guild what she knew of her family: a beloved grandmother, a mother who left for the memorial party, a cruel uncle named Kryn and his vanished wife Vivesna. Inside the manor the Guild found a guest book whose last entries are twenty-four years old, and the ghosts of a household still keeping its memorial party. They laid the ballroom's dancers to rest and the guest Perius Anmater faded in peace. Why the household vanished, and what waits on the upper floors, is not known.
 
 ### [[Sune's Knght]]
 *Active · Personal*
@@ -219,6 +219,7 @@ Journalist and smuggler Tumble La’bumble has been apprehended by the Champions
 
 ## Past digests
 
+- [[This Week in Eryndor 1026-12-12]]
 - [[This Week in Eryndor 1026-12-05]]
 - [[This Week in Eryndor 1026-11-28]]
 - [[This Week in Eryndor 1026-11-21]]
