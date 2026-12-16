@@ -154,8 +154,10 @@ A timeline entry is 2 to 4 sentences about what happened in that one quest, for 
 1. `POST runs` `{"kind":"friday"}`. Then `GET status`: if `publishingPaused`, finish the run with
    summary "paused" and stop.
 2. `POST defaults`: unanswered nice-to-know questions take their default.
-3. `GET publishable` (the answered quests, with each question's `status` and `answer`) and
-   `GET threads`.
+3. `GET publishable` (the answered quests, with each question's `status` and `answer`),
+   `GET threads`, and `GET threads/changed` (threads the lore master created or changed on the Lore
+   Desk since last Friday; see "Threads changed on the Lore Desk" below). If `GET threads/changed`
+   answers 404, the site doesn't have it yet: treat it as an empty list.
 4. **Read the answers.** For each question:
    - `Accepted` or `Defaulted`: the `suggestion` stands.
    - `Corrected`: the `answer` replaces it. On a `Page`, the answer is the edited text.
@@ -185,9 +187,12 @@ A timeline entry is 2 to 4 sentences about what happened in that one quest, for 
    }
    ```
 
-   - **Timeline:** one entry per publishable quest, in the thread the quest now belongs to (the
-     thread's `quests` list in `GET threads`). Standalone quests get no entry, but they can appear in
-     the digest.
+   - **Timeline:** one entry per publishable quest, in each thread whose `quests` list in
+     `GET threads` has it. A quest can be in more than one thread (`related: true` marks one the lore
+     master connected to a second thread); it gets an entry on each. Standalone quests get no entry,
+     but they can appear in the digest.
+   - **Changed threads** add their own entries to `prose.threads`; see "Threads changed on the Lore
+     Desk" below.
    - **Members:** the quest's roster.
    - **Quote:** optional. At most 25 words from that quest's best-rated report, attributed to the
      character.
@@ -204,10 +209,14 @@ A timeline entry is 2 to 4 sentences about what happened in that one quest, for 
 6. Run `node tools/chronicle/chronicle.mjs build /tmp/chronicle-input.json`. It prints a report. Its
    `errors` (for example a thread named the same as an NPC page) skip only that page, so note them in
    the run summary and carry on.
-7. For each thread you wrote, `PUT threads/{id}` with `{"whereItStands": "..."}`, so the site and the
-   Story Board match the lore site.
+7. For each thread whose `whereItStands` you wrote, `PUT threads/{id}` with `{"whereItStands": "..."}`,
+   so the site and the Story Board match the lore site.
 8. Commit and push: `git add -A content && git commit -m "Chronicle: week of <weekOf>" && git push origin HEAD:v4`.
-9. For each quest you published, `POST batches/{batchId}/published`.
+9. For each quest you published, `POST batches/{batchId}/published`. For each thread in
+   `GET threads/changed` that the build wrote (or removed, for a hidden one), `POST threads/{id}/chronicled`
+   with `{"changedUtc": "<its changedUtc, exactly as GET threads/changed sent it>"}`. Only after the
+   push in step 8 worked. Skip a thread the script reported an error for: it stays on the list for
+   next week.
 10. `POST announcements` with:
     - `title`: "This Week in Eryndor"
     - `body`: two sentences in the archivist's voice
@@ -219,8 +228,43 @@ A timeline entry is 2 to 4 sentences about what happened in that one quest, for 
 11. `POST runs/{runId}/finish` with a short summary: quests published, pages created and updated, any
     script errors.
 
-If nothing is publishable, skip steps 5 to 10 and finish with summary "nothing to publish". Don't
-commit an empty week.
+If nothing is publishable **and** `GET threads/changed` is empty, skip steps 5 to 10 and finish with
+summary "nothing to publish". Don't commit an empty week.
+
+If nothing is publishable but some threads changed, still do steps 5 to 9 for those threads, with no
+`digest` in the input (the newest digest stays as it is), commit message
+`Chronicle: thread updates <weekOf>`, and no announcement (skip step 10).
+
+### Threads changed on the Lore Desk
+
+`GET threads/changed` lists every thread the lore master created, edited, resolved or reopened since
+it was last written into the vault, or whose quests they changed on the thread editor (connecting an
+older quest, for example). The site already holds the lore master's answer, so nothing here goes to the
+Lore Desk as a question: it is canon. Each visible thread comes with `changedUtc` and its played quests,
+each with `questLogId`, `questName`, `playedUtc`, `related`, `awaitingDesk`, `publicSummary`, `roster`
+and `reports`. A hidden thread comes with only `id`, `isHidden: true` and `changedUtc`.
+
+For each visible changed thread, add an entry to `prose.threads` (at least `{"id": n}`, so a brand-new
+thread gets its page even with no quests yet):
+
+- **Timeline:** find the thread's page (search `content/3. History & Lore/The Chronicle/Threads/` for
+  `chronicle-thread-id: <id>`). Write an entry, the same way as above, for every quest in its list that
+  the page doesn't have yet (no `<!-- quest:<questLogId> -->` marker on it). Skip a quest with
+  `awaitingDesk: true` (it reaches the page through the Lore Desk) and a quest you're already writing
+  into this thread from `GET publishable` this week. A new thread has no page, so every quest gets one.
+  The same hard rules apply: the public summary is the source of truth. If an older summary
+  contradicts the thread, write the entry from the summary and say so in the run summary.
+- **`whereItStands`:** the lore master's words stand. Only when the thread's `whereItStands` in
+  `GET threads` is empty, write one from its quests (and `PUT` it in step 7).
+- **`latestDevelopment`:** only when you added the thread's newest entry.
+- Everything else on the page (name, status, scale, section, ongoing, questions, key figures,
+  factions, places, resolved or not) comes from `GET threads`, and the script rebuilds it. A renamed
+  thread's page is found by its id and renamed by the script.
+- **Digest:** on a week with a digest, list a thread created since last Friday under "New threads".
+  An older quest newly connected to a thread is not news: leave it out of the digest.
+
+A quest taken out of a thread keeps its old entry on that page; the lore master removes it in Obsidian
+if they want it gone. Never remove timeline entries yourself.
 
 ## Layout (made by the script; don't hand-edit these)
 
