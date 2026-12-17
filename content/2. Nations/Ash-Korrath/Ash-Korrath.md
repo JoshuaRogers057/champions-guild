@@ -80,12 +80,16 @@ Ash-Korrath has extensive smuggling rings, soul traffickers, and infernal debt c
 
 ## Old Blood
 
-**Trait: Ashen Flame of the Old Blood**
+**Trait: Flame of the Old Blood**
 
-> **Effect (Level 7):** Once per long rest, when you take damage you can use your reaction to force the attacker to make a Dexterity saving throw (DC = 8 + proficiency bonus + Charisma modifier) or take 2d10 fire damage and be blinded for a minute.
-> **Drawback:** After using this feature, you are blinded for the next minute.
+> **Effect (Level 7):** Once per long rest, when you take damage from an enemy within 15 feet, you may use your reaction to force all creatures within 15 feet to make a Wisdom saving throw (DC = 8 + your proficiency bonus + your Charisma modifier) or become frightened for 1 minute, repeating the saving throw at the end of each of their turns.
+> **Drawback:** After using this feature, you gain one level of exhaustion.
 
-**Physical Markings:** Blackened veins glowing faintly like magma, eyes shimmer with burning embers, a persistent smell of ash clings to their presence.
+**Eligibility:** Lineage tracing back to the infernal bloodlines of the ruling council of Infernal Lords of Ash-Korrath within three generations.
+
+**Physical Markings:** A mark or tattoo around the eyes with a faint infernal glow.
+
+Full rules: [[Tieflings - Flame of the Old Blood]].
 
 ---
 

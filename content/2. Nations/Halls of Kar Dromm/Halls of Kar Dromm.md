@@ -69,10 +69,12 @@ A rogue coalition of bandits and mercenaries led by Gorath "The Butcher" Krenz, 
 
 Dwarven noble families and individuals with noble lineage within four generations may manifest the Old Blood.
 
-> **Level 7 Power:** As a bonus action, gain resistance to bludgeoning, piercing, and slashing damage for 1 round.
-> **Cost:** On the following round, gain vulnerability to those same damage types.
+> **Level 7 Power:** Once per long rest, as a reaction, you gain resistance to bludgeoning, piercing, and slashing damage until the end of your turn.
+> **Drawback:** On the following round, you gain vulnerability to those same damage types.
 
-**Appearance:** Broader frame, muscular build, and dwarven rune tattoos around the eyes.
+**Physical Markings:** Ritual-like symbols around the eyes.
+
+Full rules: [[Dwarves - Weight of the Old Blood]].
 
 ---
 

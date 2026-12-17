@@ -96,12 +96,16 @@ An unofficial resistance group operating beneath Auris Prime in the tunnels of t
 
 ## Old Blood
 
-**Trait: Radiance of the Firstborn**
+**Trait: Radiance of the Old Blood**
 
-> **Effect (Level 7):** Once per long rest, when you or an ally within 30 feet takes damage from an enemy, you may use your reaction to emit a burst of radiant light. The attacker must make a Dexterity saving throw (DC = 8 + proficiency bonus + Charisma modifier) or take 2d10 radiant damage and be blinded until the start of their next turn.
-> **Drawback:** After using this ability, you are blinded for the next minute.
+> **Effect (Level 7):** Once per long rest, when you take damage from an enemy within 30 feet, you may use your reaction to emit a burst of radiant light. The attacker must make a Dexterity saving throw (DC = 8 + your proficiency bonus + your Charisma modifier) or take 3d8 radiant damage and be blinded until the start of their next turn.
+> **Drawback:** After using this ability, you are blinded until the start of your next turn.
 
-**Physical Markings:** Glowing veins of silver or gold beneath the skin, faint motes of light trail behind them, and their voices momentarily echo with celestial resonance.
+**Eligibility:** High houses, lordly bloodlines, or military officers within three generations.
+
+**Physical Markings:** A glowing symbol around the eyes.
+
+Full rules: [[Aasimar - Radiance of the Old Blood]].
 
 ---
 

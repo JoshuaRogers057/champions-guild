@@ -93,10 +93,14 @@ A mobile warband of berserker-cavalry raised from Clan Frostbane and Hillroot (~
 
 **Trait: Echo of the Titanborn**
 
-> **Effect (Level 7):** Once per long rest, as a bonus action, enter a Titan's Trance for 1 minute. Gain temporary HP equal to proficiency bonus at the start of each turn. Gain resistance to cold damage. Carrying capacity doubles and you are considered one size larger.
-> **Drawback:** When the trance ends, gain one level of exhaustion.
+> **Effect (Level 7):** Once per long rest, as an action, you may enter a Titan's Trance for 1 minute. While in this trance, you gain resistance to one elemental damage type of your choice: fire, lightning, thunder, cold, or poison.
+> **Drawback:** When the trance ends, you immediately gain one level of exhaustion.
 
-**Physical Markings:** Skin hardens and becomes stone-like around the eyes. Glowing giant-runes etch across arms and chest.
+**Eligibility:** Goliaths in leadership positions and their direct descendants.
+
+**Physical Markings:** Glowing runes and tattoos etched into the skin.
+
+Full rules: [[Goliaths - Echo of the Titanborn]].
 
 ---
 

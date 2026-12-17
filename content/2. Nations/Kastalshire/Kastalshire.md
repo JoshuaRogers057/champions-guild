@@ -165,8 +165,14 @@ The Rats are known for the use of a thin dagger called the **rat's tail**. Their
 
 Some humans awaken ancient power known as the Old Blood. Those who do are immediately elevated to minor nobility, provided they have noble ancestry within five generations.
 
-> **Level 7 Power:** Once per long rest, when you fail an attack roll, saving throw, or ability check, you may reroll it.
-> **Drawback:** After using this feature, you immediately gain 1 level of exhaustion.
+**Trait: Knack of the Old Blood**
+
+> **Level 7 Power:** Once per long rest, when you fail a saving throw, you may reroll it. You must use the new roll.
+> **Drawback:** After using this feature, you immediately gain one level of exhaustion.
+
+**Physical Markings:** A mysterious mark or tattoo around the eyes.
+
+Full rules: [[Humans - Knack of the Old Blood]].
 
 In Kastalshire, Old Blood reinforces the nobility's claim to ancient legitimacy. Most barons and higher nobles are connected to Old Blood families or claim descent from them. This does not make all nobles worthy, but it does make bloodline politics difficult to dismiss. To many commoners, Old Blood is both proof of destiny and proof that the powerful will always find another reason to remain powerful.
 

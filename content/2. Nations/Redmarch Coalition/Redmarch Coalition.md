@@ -100,10 +100,14 @@ Borgnar hosts Redmarch's largest black market. Codes and sign language common to
 
 The Old Blood manifests in Goblinoids from ruling lineages. When this occurs, the individual is granted immediate status as a raid leader, the equivalent to nobility.
 
-> **Level 7 Power — Fury of the Fallen:** Once per long rest, when reduced to 0 HP but not killed outright, you may take the Attack action before falling unconscious (no movement).
-> **Drawback:** After using this feature, you fall unconscious with 1 failed death saving throw.
+**Trait: Fury of the Old Blood**
 
-Marked by red-black tattoos, battle visions, or rage-induced strength. Anyone who develops these marks is usually brought before the Council of Blood or immediately given a warband to lead.
+> **Level 7 Power:** Once per long rest, when you are reduced to 0 hit points but not killed outright, you may take the Attack action before falling unconscious. This feature does not grant movement and does not stack with Relentless Endurance.
+> **Drawback:** After using this feature, you immediately fall unconscious and suffer one failed death saving throw.
+
+**Physical Markings:** A mark or tattoo around the eyes. Anyone who develops these marks is usually brought before the Council of Blood or immediately given a warband to lead.
+
+Full rules: [[Orcs & Goblinoids - Fury of the Old Blood]].
 
 ---
 

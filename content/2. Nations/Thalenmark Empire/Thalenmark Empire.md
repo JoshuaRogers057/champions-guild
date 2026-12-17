@@ -124,8 +124,10 @@ The Velvet Ledger was a driving force behind [[The Talvereth Crisis]] and **rema
 
 Halflings marked by the Old Blood bear coin-like circles around their eyes and temples. Anyone with a marked ancestor within three generations may manifest it.
 
-> **Level 7 Power: Boundless Fortune** — Once per long rest, impose disadvantage on an attack roll made against you or an ally within 30 feet before the roll is made.
-> **Level 7 Drawback: Fraying Luck** — Your next attack roll, saving throw, or ability check is made with disadvantage.
+> **Level 7 Power:** Once per long rest, you can force an enemy to reroll an attack roll made against you.
+> **Drawback:** Your next attack roll, saving throw, or ability check is made with disadvantage.
+
+Full rules: [[Halflings - Luck of the Old Blood]].
 
 Some halfling families consider these markings sacred; others see them as dangerous temptations. The Gilded Council neither endorses nor opposes them — though rumors persist that several Council members are Old Blood descendants.
 
