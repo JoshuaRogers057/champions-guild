@@ -13,7 +13,7 @@
 
 The power of the Old Blood is a mysterious force limited to the highest echelon of powerful families and bloodlines. Each manifestation is paired with a significant drawback that cannot be avoided or reduced.
 
-> Any player wishing to use an Old Blood trait must first receive approval through the **#approvals** channel on the Discord.
+> To ask for your Old Blood, open a new ticket on the Guild website and choose **Character Approvals → Active Character Approval**. Pick your character, tick the Old Blood and explain how their lineage qualifies. Your character must be level 7 or higher. An Admin, Loremaster or High Scribe approves or rejects the request, and an approved Old Blood is added to your character sheet.
 
 ---
 
