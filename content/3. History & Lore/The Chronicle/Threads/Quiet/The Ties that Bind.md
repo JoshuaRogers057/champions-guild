@@ -1,15 +1,17 @@
 ---
 title: "The Ties that Bind"
+aliases:
+  - "3. History & Lore/The Chronicle/Threads/Active/The Ties that Bind"
 tags:
   - chronicle
   - thread
-  - status/active
+  - status/quiet
   - scale/personal
 chronicle-thread-id: 49
 ---
 
 <!-- chronicle:top:start -->
-> [!info] **Active** · Personal · last moved 12 Nov 1026
+> [!info] **Quiet** · Personal · last moved 12 Nov 1026
 
 ## Where it stands
 

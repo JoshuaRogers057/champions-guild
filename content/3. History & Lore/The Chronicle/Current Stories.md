@@ -174,39 +174,27 @@ Dark Knight is searching for Jester Bane, a member of the Guild of Blades and th
 ### [[Ashes of Inheritance]]
 *Active · Personal*
 
-Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them. The Champions Guild found the manor ransacked, with a mirror that moved its reflection of its own accord, a library whose books rose to attack, and wights that patrol the grounds and appear to be based in the vine-covered groundskeeper's cottage. Byscilla told the Guild what she knew of her family: a beloved grandmother, a mother who left for the memorial party, a cruel uncle named Kryn and his vanished wife Vivesna. Inside the manor the Guild found a guest book whose last entries are twenty-four years old, and the ghosts of a household still keeping its memorial party. They laid the ballroom's dancers to rest and the guest Perius Anmater faded in peace. Why the household vanished, and what waits on the upper floors, is not known.
-
-### [[Sune's Knght]]
-*Active · Personal*
-
-Valdrin of the Champions Guild asked to undertake the Vow of the Ancient Heartfire, and Sune has accepted. High Priestess Anya told the Guild's members that no one has stood this trial in more than two centuries. They learned of its dangers and the fate of those who tried it before, and agreed to face the three trials together. On the voyage to Kastalshire the Guild's ship was attacked by a Leviathan of unusual size, which escaped; its blood glowed blue-green, and its behaviour suggests something is wrong in the waters nearby.
-
-### [[The Ironchisel Dwarves]]
-*Active · Personal*
-
-The Ironchisel clan is free after generations in bondage, but it is not yet safe. Thirty-two dwarves hold a blackstone keep beneath the mountains north of the Glass Fields, with no supplies to speak of and no road home. The Champions Guild promised to carry word of them to Kar Dromm. Rhanak Steelwind means to make that journey himself.
-
-### [[The Ties that Bind]]
-*Active · Personal*
-
-Journalist and smuggler Tumble La’bumble has been apprehended by the Champions Guild. He holds valuable information about the Grand Bestiary and the orphanage smuggling ring that distributes Blue Petal, a drug that is smoked. Mara, taken with him in the search, escaped and remains at large.
+Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them. The Champions Guild found the manor ransacked, with a mirror that moved its reflection of its own accord, a library whose books rose to attack, and wights that patrol the grounds. Inside the manor they found a guest book last signed twenty-four years ago and laid the ballroom's dancing ghosts to rest. In the dining hall, where a blast had burned shadows into the floor, two wraiths drove them through a forced portal into a Feywild reflection of Raventree. There the butler Usk, alive and of elven blood, asked them to win the favour of Lady Elscieth Corvinarus so that she might free him. The Guild has begun the seneschal Saedia's tasks and has freed the sea hag Stucky from a curse. Neither Usk nor Elscieth can leave, and the groundskeeper Tymnas has vanished. Why the household vanished is not known.
 
 #### Quiet and lingering
 
 - [[The Willmer Books]] (Quiet): In a fairy mound near Lakebarrow, Madam Frump killed Allan Willmer for nearly spilling her secrets.
-- [[The Dusk Queen's Shattered Soul]] (Quiet): The shards of the Dusk Queen's soul were delivered to the Oakspire Enclave just ahead of the Queen's pursuit, and the Enclave demanded Synthia's return.
+- [[The Ironchisel Dwarves]] (Quiet): The Champions Guild freed the Ironchisel dwarves from their fire giant masters and took the Emberheart from the forge.
+- [[The Ties that Bind]] (Quiet): The Champions Guild caught Tumble La’bumble while searching for creatures missing from Professor Gus Vellmound’s menagerie, but Mara got away.
 - [[Lord Olsino's Plague]] (Dormant): The Guild slew the vampires, freed their captives, and learned that Lord Olsino funded the work, setting their sights on his manor.
 - [[Old Marnie and the Stolen Children]] (Dormant): At her cottage the Guild defeated the Arch Hag Marnie, but her daughters escaped and several orphanage children, Sasha among them, remain missing.
 - [[The Thing Beneath Talvereth]] (Dormant): The Guild located a warehouse where a corrupted fragment was changing those who guarded it, took the fragment back to the guild hall, and watched a scarred bald man flee.
 - [[The Wolves of Lakebarrow]] (Dormant): In the woods the Guild defeated the Big Bad Wolf's lieutenant and freed Red and Conan, but the Wolf itself remained at large.
 - [[Fog over Raethalor]] (Dormant): At Stonehall, Bogrum buried his father, killed his brother and learned disturbing things about his pact with Melthora.
 - [[The Bloodpits of Borgnar]] (Dormant): Mog'zeth agreed to go on sharing what she knows of Borgnar's factions if the Guild helps her find whoever is fixing the arena matches.
+- [[The Dusk Queen's Shattered Soul]] (Dormant): The shards of the Dusk Queen's soul were delivered to the Oakspire Enclave just ahead of the Queen's pursuit, and the Enclave demanded Synthia's return.
 - [[Kestrel and Silas Vane]] (Dormant): Kestrel learned that Silas Vane now lives as Marcellin Roth and has gone on to Talvereth.
 
 ## Concluded Stories
 
 - [[Digdug's Lost Ember]] (October 1026)
 - [[Fortunes Crossing]] (December 1025)
+- [[Sune's Knght]] (December 1026)
 - [[Tannis and the Deep Tower]] (April 1026)
 - [[The Fall of Aethrael]] (August 1026)
 - [[The Founding of the Guild]] (July 1025)
@@ -219,6 +207,7 @@ Journalist and smuggler Tumble La’bumble has been apprehended by the Champions
 
 ## Past digests
 
+- [[This Week in Eryndor 1026-12-19]]
 - [[This Week in Eryndor 1026-12-12]]
 - [[This Week in Eryndor 1026-12-05]]
 - [[This Week in Eryndor 1026-11-28]]

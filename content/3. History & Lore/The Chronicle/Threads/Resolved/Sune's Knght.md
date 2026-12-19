@@ -1,21 +1,23 @@
 ---
 title: "Sune's Knght"
+aliases:
+  - "3. History & Lore/The Chronicle/Threads/Active/Sune's Knght"
 tags:
   - chronicle
   - thread
-  - status/active
+  - status/resolved
   - scale/personal
 chronicle-thread-id: 53
 ---
 
 <!-- chronicle:top:start -->
-> [!info] **Active** · Personal · last moved 3 Dec 1026
+> [!info] **Resolved** · Personal · last moved 12 Dec 1026
 
 ## Where it stands
 
-Valdrin of the Champions Guild asked to undertake the Vow of the Ancient Heartfire, and Sune has accepted. High Priestess Anya told the Guild's members that no one has stood this trial in more than two centuries. They learned of its dangers and the fate of those who tried it before, and agreed to face the three trials together. On the voyage to Kastalshire the Guild's ship was attacked by a Leviathan of unusual size, which escaped; its blood glowed blue-green, and its behaviour suggests something is wrong in the waters nearby.
+Valdrin and Molly of the Champions Guild completed the rite at the Temple of Sune, with Luca, Sylvie and Eldarin beside them. The temple confirmed their success and commended all five for their service. They returned safely to the Guild. Valdrin and Molly are preparing to marry, though the ceremony is yet to be arranged.
 
-**Latest development:** Sune accepted Valdrin's request, and the Guild agreed to face the three trials together.
+**Latest development:** Valdrin and Molly completed the rite at the Temple of Sune, and the thread is closed.
 
 <!-- chronicle:top:end -->
 
@@ -33,6 +35,18 @@ Five members of the Champions Guild, Valdrin and Molly Quilhart among them, sail
 
 [Read the full quest record →](https://championsguildrpg.com/questLogs/717)
 <!-- /quest:717 -->
+
+### December 1026
+
+<!-- quest:728 -->
+**12 Dec 1026: Unyelding Vow (P2)**
+
+Valdrin and Molly undertook a sacred rite at the Temple of Sune, with Luca, Sylvie and Eldarin beside them. The Champions Guild completed the challenges set before them, supporting one another. The temple confirmed their success and commended all five, who returned safely to the Guild. Valdrin and Molly are preparing to marry, and the ceremony is yet to be arranged.
+
+*Guild members present:* [Luca Rasvid](https://championsguildrpg.com/characters/285/backstory) · [Sylvie](https://championsguildrpg.com/characters/452/backstory) · [Molly Quilhart](https://championsguildrpg.com/characters/344/backstory) · [Valdrin](https://championsguildrpg.com/characters/343/backstory) · [Eldarin Solari](https://championsguildrpg.com/characters/310/backstory)
+
+[Read the full quest record →](https://championsguildrpg.com/questLogs/728)
+<!-- /quest:728 -->
 <!-- chronicle:timeline:end -->
 
 <!-- chronicle:lists:start -->

@@ -1,15 +1,17 @@
 ---
 title: "The Dusk Queen's Shattered Soul"
+aliases:
+  - "3. History & Lore/The Chronicle/Threads/Quiet/The Dusk Queen's Shattered Soul"
 tags:
   - chronicle
   - thread
-  - status/quiet
+  - status/dormant
   - scale/faction
 chronicle-thread-id: 12
 ---
 
 <!-- chronicle:top:start -->
-> [!info] **Quiet** · Faction · Mysteries & Arcana · last moved 19 Sep 1026
+> [!info] **Dormant** · Faction · Mysteries & Arcana · last moved 19 Sep 1026
 
 ## Where it stands
 

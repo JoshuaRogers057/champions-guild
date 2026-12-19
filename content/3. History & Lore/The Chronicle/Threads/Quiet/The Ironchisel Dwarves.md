@@ -1,15 +1,17 @@
 ---
 title: "The Ironchisel Dwarves"
+aliases:
+  - "3. History & Lore/The Chronicle/Threads/Active/The Ironchisel Dwarves"
 tags:
   - chronicle
   - thread
-  - status/active
+  - status/quiet
   - scale/personal
 chronicle-thread-id: 51
 ---
 
 <!-- chronicle:top:start -->
-> [!info] **Active** · Personal · last moved 18 Nov 1026
+> [!info] **Quiet** · Personal · last moved 18 Nov 1026
 
 ## Where it stands
 

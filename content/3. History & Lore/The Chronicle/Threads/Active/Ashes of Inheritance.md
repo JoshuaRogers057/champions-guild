@@ -9,13 +9,13 @@ chronicle-thread-id: 52
 ---
 
 <!-- chronicle:top:start -->
-> [!info] **Active** · Personal · last moved 1 Dec 1026
+> [!info] **Active** · Personal · last moved 15 Dec 1026
 
 ## Where it stands
 
-Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them. The Champions Guild found the manor ransacked, with a mirror that moved its reflection of its own accord, a library whose books rose to attack, and wights that patrol the grounds and appear to be based in the vine-covered groundskeeper's cottage. Byscilla told the Guild what she knew of her family: a beloved grandmother, a mother who left for the memorial party, a cruel uncle named Kryn and his vanished wife Vivesna. Inside the manor the Guild found a guest book whose last entries are twenty-four years old, and the ghosts of a household still keeping its memorial party. They laid the ballroom's dancers to rest and the guest Perius Anmater faded in peace. Why the household vanished, and what waits on the upper floors, is not known.
+Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them. The Champions Guild found the manor ransacked, with a mirror that moved its reflection of its own accord, a library whose books rose to attack, and wights that patrol the grounds. Inside the manor they found a guest book last signed twenty-four years ago and laid the ballroom's dancing ghosts to rest. In the dining hall, where a blast had burned shadows into the floor, two wraiths drove them through a forced portal into a Feywild reflection of Raventree. There the butler Usk, alive and of elven blood, asked them to win the favour of Lady Elscieth Corvinarus so that she might free him. The Guild has begun the seneschal Saedia's tasks and has freed the sea hag Stucky from a curse. Neither Usk nor Elscieth can leave, and the groundskeeper Tymnas has vanished. Why the household vanished is not known.
 
-**Latest development:** The Guild entered the manor by the front door, met the ghost of the guest Perius Anmater, and laid the ballroom's dancers to rest.
+**Latest development:** The Guild fled two wraiths through a forced portal into a Feywild reflection of Raventree, where the butler Usk asked for their help.
 
 <!-- chronicle:top:end -->
 
@@ -59,6 +59,16 @@ Five members of the Champions Guild withdrew from the groundskeeper's cottage wh
 
 [Read the full quest record →](https://championsguildrpg.com/questLogs/721)
 <!-- /quest:721 -->
+
+<!-- quest:724 -->
+**8 Dec 1026: Ashes of Inheritance: Part 4**
+
+Five members of the Champions Guild searched the east hall of Raventree manor, then found the dining hall scarred by a great blast. Two wraiths, bound to a light that was two portals forced into one, drove them through it into a Feywild reflection of the manor. There the butler Usk, alive and of elven blood, asked them to win the favour of Lady Elscieth Corvinarus. The Guild settled the quarrel at the maze pond by freeing the sea hag Stucky from her curse, and it learned that Presto is warforged.
+
+*Guild members present:* [Mirjam](https://championsguildrpg.com/characters/444/backstory) · [Anise](https://championsguildrpg.com/characters/466/backstory) · [Ember](https://championsguildrpg.com/characters/521/backstory) · [Ivankor Scalebound](https://championsguildrpg.com/characters/296/backstory) · [Presto](https://championsguildrpg.com/characters/523/backstory)
+
+[Read the full quest record →](https://championsguildrpg.com/questLogs/724)
+<!-- /quest:724 -->
 <!-- chronicle:timeline:end -->
 
 <!-- chronicle:lists:start -->
