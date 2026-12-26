@@ -58,11 +58,6 @@ Criminal organisations across Eryndor are growing more organised, wealthy and po
 
 Airships are rapidly changing military and economic power across Eryndor. The Drakmir Dominion, Talvereth and Lexovar already own one or more, while Kastalshire, Sylvandar and the Forged Sands are close to fielding their own. The Guild has sailed in them itself, and has been hired to feed the trade: it gathered silk for airship sails in canyons on the border of the Drakmir Dominion and the Forged Sands, and recovered a compass built to work aboard an airship from thieves who meant to sell it to the Redmarch Coalition. In March a first airship, nearly finished in a Thalenmark warehouse, was taken in a raid that killed every worker on the site, and no one claimed it.
 
-### [[Clan Glimveil's Foothold]]
-*Active · Nation · Crises & Wars*
-
-Rurik Grimveil's Clan Glimveil, a small goliath clan of the far northern tundra that was once always one bad winter from extinction, now holds Castle Kelgor, said to lie in far eastern Kastalshire. Lord Elric Halister, its former ruler, was killed by members of the Guild who entered as traders in March, and the castle's plans and a hidden tunnel route were given to Rurik. The stronghold gives Thundrakar's goliaths a fortified foothold for raids into Kastalshire. The Crown is unlikely to tolerate the incursion for long, and a major Kastalshire response is expected, though none is yet known. The Guild's standing with Rurik, built over three missions, remains good. In November the Champions Guild was sent after a dragon's hoard and settled the matter peacefully with two giants, Varkhul and Hrothgar, who may want to hire the Guild again. Known only within the Guild: the dragon was Sevroth de Falis, a banker, who gave up violence long ago.
-
 ### [[Kar Dromm in Crisis]]
 *Ongoing · Nation · Crises & Wars*
 
@@ -103,6 +98,11 @@ The Crown's increasingly centralized rail system and political control are provo
 
 Foreign nations increasingly want permanent access to the Scar's resources and strategic position, and the Genasi keep resisting attempts to turn trade agreements into footholds. In the spring the Champions Guild escorting two Kalashtar to the Skywake Festival reached the Scar just as an elemental crystal was stolen from Vaelor. The thieves proved to be the Kalashtar themselves, and the Guild turned them in. The crystal was put back, but it did not repair the damage: the floating islands kept destabilizing, and others began to show the same signs. No one yet understands what is stirring in the Scar's elemental currents.
 
+### [[Clan Glimveil's Foothold]]
+*Quiet · Nation · Crises & Wars*
+
+Rurik Grimveil's Clan Glimveil, a small goliath clan of the far northern tundra that was once always one bad winter from extinction, now holds Castle Kelgor, said to lie in far eastern Kastalshire. Lord Elric Halister, its former ruler, was killed by members of the Guild who entered as traders in March, and the castle's plans and a hidden tunnel route were given to Rurik. The stronghold gives Thundrakar's goliaths a fortified foothold for raids into Kastalshire. The Crown is unlikely to tolerate the incursion for long, and a major Kastalshire response is expected, though none is yet known. The Guild's standing with Rurik, built over three missions, remains good. In November the Champions Guild was sent after a dragon's hoard and settled the matter peacefully with two giants, Varkhul and Hrothgar, who may want to hire the Guild again. Known only within the Guild: the dragon was Sevroth de Falis, a banker, who gave up violence long ago.
+
 ### [[Polaris in Thundrakar]]
 *Quiet · Nation · Intrigue & Crime*
 
@@ -137,11 +137,6 @@ The great wars are over, but Eryndor is not truly at peace. Old grudges, new wea
 
 Awakenings of the mysterious Old Blood are becoming more frequent throughout Eryndor. No one yet understands why. Those who awaken are said to carry a mark and a cost that cannot be avoided or lessened. No Guild quest bears on the cause.
 
-### [[Footprints in the Ash]]
-*Active · Nation*
-
-The phoenix beneath Ash-Korrath is dead, and a second elemental has now been found tainted. The Leviathan beneath the Scar of Vaelor's drowned oasis was woken by corrupting orbs set beside its pearls. The Champions Guild destroyed the orbs and relit the pearls, and the creature sleeps again. The sabotage looks like the work of one patient person who understands the Scar's elemental magic. Most of the Leviathan's power was being drawn away, as the phoenix's was, and Guild members believe the four elementals feed a seal or lock that someone is taking apart. Two sites remain, and both may already have been tampered with.
-
 ### [[Lexovar's Hidden War]]
 *Ongoing · Nation · Intrigue & Crime*
 
@@ -157,14 +152,14 @@ A vast collection of genealogies, hidden roads, treaties, testimony and cultural
 
 The sentient bell-construct called Knell has escaped the Arcanum. It was born when mixed magic at the Arcanum woke a bell to awareness, and in May wild magic surged through the academy from the bell tower. The Champions Guild stopped the immediate threat and saved the school, but Knell fled before it could be destroyed or contained. Its whereabouts are unknown, and it is said to seek vengeance on the students whose magic brought it to life.
 
+### [[Footprints in the Ash]]
+*Quiet · Nation*
+
+The phoenix beneath Ash-Korrath is dead, and a second elemental has now been found tainted. The Leviathan beneath the Scar of Vaelor's drowned oasis was woken by corrupting orbs set beside its pearls. The Champions Guild destroyed the orbs and relit the pearls, and the creature sleeps again. The sabotage looks like the work of one patient person who understands the Scar's elemental magic. Most of the Leviathan's power was being drawn away, as the phoenix's was, and Guild members believe the four elementals feed a seal or lock that someone is taking apart. Two sites remain, and both may already have been tampered with.
+
 ## The Guild's Own Stories
 
 *Debts, rescues, rivals and old wounds: the stories the Guild's members carry.*
-
-### [[The Smiles Gang]]
-*Active · City · Mysteries & Arcana*
-
-The Smiles Gang, a band of criminals dressed as clowns, has troubled Ciliren for more than a year, with ransom traps in the mountains, victims lured from the streets, and fencing for sea elves, all under the eye of a servant of Norebo. The Champions Guild has broken their schemes more than once, yet the gang's leader in the floating isles escaped through a portal. The strange girl Nesser, kept in the gang's bunker, is unexplained. Sea elves have now been found attacking a topaz dragon's nest, and the attackers wore the radiant star the Guild links to Polaris. Why they wanted the eggs is unknown.
 
 ### [[A Deadly Designer Plan]]
 *Active · Personal*
@@ -174,10 +169,16 @@ Dark Knight is searching for Jester Bane, a member of the Guild of Blades and th
 ### [[Ashes of Inheritance]]
 *Active · Personal*
 
-Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them. The Champions Guild found the manor ransacked, with a mirror that moved its reflection of its own accord, a library whose books rose to attack, and wights that patrol the grounds. Inside the manor they found a guest book last signed twenty-four years ago and laid the ballroom's dancing ghosts to rest. In the dining hall, where a blast had burned shadows into the floor, two wraiths drove them through a forced portal into a Feywild reflection of Raventree. There the butler Usk, alive and of elven blood, asked them to win the favour of Lady Elscieth Corvinarus so that she might free him. The Guild has begun the seneschal Saedia's tasks and has freed the sea hag Stucky from a curse. Neither Usk nor Elscieth can leave, and the groundskeeper Tymnas has vanished. Why the household vanished is not known.
+Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them. The Champions Guild found the manor ransacked and laid the ballroom's dancing ghosts to rest, then fled two wraiths through a forced portal into a Feywild reflection of Raventree. There the butler Usk, alive and of elven blood, asked them to win the favour of Lady Elscieth Corvinarus so that she might free him. The Guild has since learned that Elscieth, consumed by her power over the estate, has become Sylvaria, and that the seneschal Saedia and the groundskeeper Chirneros keep her asleep in a tree of dreams beyond the maze. A force called the Revel fills the dining and dance halls, and the Red Scullion may be behind it. The Guild has refused the sprites' offer to poison the Scullion's kitchen herbs, and the creature Shambly now roams the grounds near the maze. The groundskeeper Tymnas has vanished, and four successors have died. Why the household vanished is not known.
+
+### [[Marnie's Prophecy]]
+*Active · Personal*
+
+what did Marnie's prophecy revel
 
 #### Quiet and lingering
 
+- [[The Smiles Gang]] (Quiet): The Champions Guild met sea elves who had been sent to take a topaz dragon's eggs, and learned that the attackers wore the sign of Polaris.
 - [[The Willmer Books]] (Quiet): In a fairy mound near Lakebarrow, Madam Frump killed Allan Willmer for nearly spilling her secrets.
 - [[The Ironchisel Dwarves]] (Quiet): The Champions Guild freed the Ironchisel dwarves from their fire giant masters and took the Emberheart from the forge.
 - [[The Ties that Bind]] (Quiet): The Champions Guild caught Tumble La’bumble while searching for creatures missing from Professor Gus Vellmound’s menagerie, but Mara got away.
@@ -207,6 +208,7 @@ Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostf
 
 ## Past digests
 
+- [[This Week in Eryndor 1026-12-26]]
 - [[This Week in Eryndor 1026-12-19]]
 - [[This Week in Eryndor 1026-12-12]]
 - [[This Week in Eryndor 1026-12-05]]

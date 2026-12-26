@@ -9,13 +9,13 @@ chronicle-thread-id: 52
 ---
 
 <!-- chronicle:top:start -->
-> [!info] **Active** · Personal · last moved 15 Dec 1026
+> [!info] **Active** · Personal · last moved 22 Dec 1026
 
 ## Where it stands
 
-Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them. The Champions Guild found the manor ransacked, with a mirror that moved its reflection of its own accord, a library whose books rose to attack, and wights that patrol the grounds. Inside the manor they found a guest book last signed twenty-four years ago and laid the ballroom's dancing ghosts to rest. In the dining hall, where a blast had burned shadows into the floor, two wraiths drove them through a forced portal into a Feywild reflection of Raventree. There the butler Usk, alive and of elven blood, asked them to win the favour of Lady Elscieth Corvinarus so that she might free him. The Guild has begun the seneschal Saedia's tasks and has freed the sea hag Stucky from a curse. Neither Usk nor Elscieth can leave, and the groundskeeper Tymnas has vanished. Why the household vanished is not known.
+Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them. The Champions Guild found the manor ransacked and laid the ballroom's dancing ghosts to rest, then fled two wraiths through a forced portal into a Feywild reflection of Raventree. There the butler Usk, alive and of elven blood, asked them to win the favour of Lady Elscieth Corvinarus so that she might free him. The Guild has since learned that Elscieth, consumed by her power over the estate, has become Sylvaria, and that the seneschal Saedia and the groundskeeper Chirneros keep her asleep in a tree of dreams beyond the maze. A force called the Revel fills the dining and dance halls, and the Red Scullion may be behind it. The Guild has refused the sprites' offer to poison the Scullion's kitchen herbs, and the creature Shambly now roams the grounds near the maze. The groundskeeper Tymnas has vanished, and four successors have died. Why the household vanished is not known.
 
-**Latest development:** The Guild fled two wraiths through a forced portal into a Feywild reflection of Raventree, where the butler Usk asked for their help.
+**Latest development:** Saedia told the Guild that Elscieth has become Sylvaria, kept asleep in a tree of dreams beyond the maze.
 
 <!-- chronicle:top:end -->
 
@@ -69,6 +69,16 @@ Five members of the Champions Guild searched the east hall of Raventree manor, t
 
 [Read the full quest record →](https://championsguildrpg.com/questLogs/724)
 <!-- /quest:724 -->
+
+<!-- quest:730 -->
+**15 Dec 1026: Ashes of Inheritance: Part 5**
+
+Five members of the Champions Guild called on the sprites in the greenhouse, who keep the grounds and serve as the estate's auxiliary guard. The sprites proposed poisoning the herbs they supply to the Red Scullion's kitchen, to weaken her and the Revel she brought into the dining hall. The Guild declined for now and told Saedia, who regrets the sprites' methods but counts them as allies. Presto sent the satyrs away with talk of a finer party in the next domain, and Saedia revealed that Elscieth has become Sylvaria, kept asleep in a tree of dreams beyond the maze.
+
+*Guild members present:* [Mirjam](https://championsguildrpg.com/characters/444/backstory) · [Anise](https://championsguildrpg.com/characters/466/backstory) · [Ember](https://championsguildrpg.com/characters/521/backstory) · [Ivankor Scalebound](https://championsguildrpg.com/characters/296/backstory) · [Presto](https://championsguildrpg.com/characters/523/backstory)
+
+[Read the full quest record →](https://championsguildrpg.com/questLogs/730)
+<!-- /quest:730 -->
 <!-- chronicle:timeline:end -->
 
 <!-- chronicle:lists:start -->

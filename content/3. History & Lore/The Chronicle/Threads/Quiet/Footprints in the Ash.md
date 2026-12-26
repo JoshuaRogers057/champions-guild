@@ -1,15 +1,17 @@
 ---
 title: "Footprints in the Ash"
+aliases:
+  - "3. History & Lore/The Chronicle/Threads/Active/Footprints in the Ash"
 tags:
   - chronicle
   - thread
-  - status/active
+  - status/quiet
   - scale/nation
 chronicle-thread-id: 50
 ---
 
 <!-- chronicle:top:start -->
-> [!info] **Active** · Nation · last moved 24 Nov 1026
+> [!info] **Quiet** · Nation · last moved 24 Nov 1026
 
 ## Where it stands
 

@@ -5,18 +5,23 @@ tags:
   - digest
 ---
 
-> [!note] The newest weekly digest, for 19 Dec 1026. Earlier weeks: [[Current Stories#Past digests|past digests]].
+> [!note] The newest weekly digest, for 26 Dec 1026. Earlier weeks: [[Current Stories#Past digests|past digests]].
 
-# Raventree Reflected in the Feywild, and a Queen Overthrown at the Fair
+# A Sleeping Lady in the Feywild, and a Medusa Sold at Auction
 
-In the Feywild, the Guild's members are bound to the household of a reflected Raventree, while a pocket-realm fair has been freed from its queen. In Kastalshire, Sune has confirmed the rite of two of the Guild's own.
+In the Feywild reflection of Raventree, the Guild has learned where the lady of the estate sleeps. Beyond it, a stolen statue and a monster of the Far Realm have been dealt with.
 
 ## Major developments
 
-- Five members of the Champions Guild fled two wraiths in Raventree manor through a forced portal and found a Feywild reflection of the estate. There the butler Usk, alive and of elven blood, asked them to win the favour of Lady Elscieth Corvinarus. They freed the sea hag Stucky from a curse, and Presto was found to be warforged. ([[Ashes of Inheritance]]) [Quest record](https://championsguildrpg.com/questLogs/724)
-- Valdrin and Molly completed the rite at the Temple of Sune with Luca, Sylvie and Eldarin, and the temple confirmed their success. The two are preparing to marry. ([[Sune's Knght]]) [Quest record](https://championsguildrpg.com/questLogs/728)
-- Five members of the Champions Guild found that a fair run by the gnome Odo was a pocket realm between the Material Plane and the Feywild, ruled by Queen Dulcibel the Fair, who took a husband each day and turned him into an animal. Valdrin was crowned King for a Day, and the Guild defeated the queen. Valdrin decreed that her captives be freed and that the fair be open to all. Odo keeps it on condition that it never traps anyone again. [Quest record](https://championsguildrpg.com/questLogs/727)
-- Five members of the Champions Guild went to Mr Todds' country cottage to find his pet mimic, Marbles, and fought off several wild mimics and a bored poltergeist. They lured Marbles out of the attic and returned him to his owner. [Quest record](https://championsguildrpg.com/questLogs/725)
-- Six members of the Champions Guild woke in a strange castle under siege by an army of goblins, orcs, ogres, giants and dragonkin. They held it until Nox killed a red dragon, and then all woke in their rooms at the guild house with the same memory. No one knows whether it was a premonition. [Quest record](https://championsguildrpg.com/questLogs/726)
+- Five members of the Champions Guild refused the sprites' offer to poison the Red Scullion's kitchen herbs and sent a group of satyrs away from the estate. Saedia revealed that Elscieth has become Sylvaria and sleeps in a tree of dreams beyond the maze. No one remembers the lord she overthrew. ([[Ashes of Inheritance]]) [Quest record](https://championsguildrpg.com/questLogs/730)
+- Six members of the Champions Guild recovered a stolen statue, a scroll and the Howler's Blade from an illicit auction outside Lexavar for Lady Catherine. The statue proved to be a petrified medusa, and the artificer Nasira Blackwell's Steelborn partner was found to be among those held for sale. ([[Marnie's Prophecy]]) [Quest record](https://championsguildrpg.com/questLogs/733)
+- Five members of the Champions Guild put down Mother, whose Far Realm monsters had been taking children, and saved some of the corrupted ones. Tartaglia returned from hiding, and Davian Stone found hints toward a resolution of his own. [Quest record](https://championsguildrpg.com/questLogs/734)
+- Five members of the Champions Guild followed a pale light through the swamp to the ghost of a druid, and destroyed the corrupt druid who had seized his family's grove. The many lost souls bound there found peace. [Quest record](https://championsguildrpg.com/questLogs/731)
+- Four members of the Champions Guild cleared a goblin hideout and recovered the crops, tools and animals stolen from Lady Arixis Zibble's farmland. [Quest record](https://championsguildrpg.com/questLogs/732)
+- Four members of the Champions Guild answered a call from the hamlet of Glasslyn and returned its missing cows, after defeating helmed horrors and an owlbear with her cubs, and scaring off a pack of wolves. [Quest record](https://championsguildrpg.com/questLogs/729)
 
-*Permanent link to this week: [[This Week in Eryndor 1026-12-19]]*
+## New threads
+
+- Marnie's Prophecy: a new story has begun. ([[Marnie's Prophecy]]) [Quest record](https://championsguildrpg.com/questLogs/733)
+
+*Permanent link to this week: [[This Week in Eryndor 1026-12-26]]*
