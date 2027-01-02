@@ -9,13 +9,13 @@ chronicle-thread-id: 52
 ---
 
 <!-- chronicle:top:start -->
-> [!info] **Active** · Personal · last moved 22 Dec 1026
+> [!info] **Active** · Personal · last moved 29 Dec 1026
 
 ## Where it stands
 
-Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them. The Champions Guild found the manor ransacked and laid the ballroom's dancing ghosts to rest, then fled two wraiths through a forced portal into a Feywild reflection of Raventree. There the butler Usk, alive and of elven blood, asked them to win the favour of Lady Elscieth Corvinarus so that she might free him. The Guild has since learned that Elscieth, consumed by her power over the estate, has become Sylvaria, and that the seneschal Saedia and the groundskeeper Chirneros keep her asleep in a tree of dreams beyond the maze. A force called the Revel fills the dining and dance halls, and the Red Scullion may be behind it. The Guild has refused the sprites' offer to poison the Scullion's kitchen herbs, and the creature Shambly now roams the grounds near the maze. The groundskeeper Tymnas has vanished, and four successors have died. Why the household vanished is not known.
+Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them. The Champions Guild found the manor ransacked and laid the ballroom's dancing ghosts to rest, then fled two wraiths through a forced portal into a Feywild reflection of Raventree. There the butler Usk, alive and of elven blood, asked them to win the favour of Lady Elscieth Corvinarus so that she might free him. The Guild has since learned that Elscieth, consumed by her power over the estate, has become Sylvaria, and that the seneschal Saedia and the groundskeeper Chirneros keep her asleep in a tree of dreams beyond the maze. A force called the Revel fills the dining and dance halls, and the Red Scullion may be behind it. The Guild has refused the sprites' offer to poison the Scullion's kitchen herbs, and the creature Shambly, wounded, now roams the grounds near the maze. A great mirror in the gallery shows the same room in darkness, and Saedia would not allow it to be taken down. The groundskeeper Tymnas has vanished, and four successors have died. Why the household vanished is not known.
 
-**Latest development:** Saedia told the Guild that Elscieth has become Sylvaria, kept asleep in a tree of dreams beyond the maze.
+**Latest development:** The Guild drove Shambly from the baths, learned that Elscieth sleeps as Sylvaria, and was given a broom of flying.
 
 <!-- chronicle:top:end -->
 
@@ -79,6 +79,16 @@ Five members of the Champions Guild called on the sprites in the greenhouse, who
 
 [Read the full quest record →](https://championsguildrpg.com/questLogs/730)
 <!-- /quest:730 -->
+
+<!-- quest:737 -->
+**22 Dec 1026: Ashes of Inheritance: Part 6**
+
+Five members of the Champions Guild refused the sprites' offer to poison the herbs of the Red Scullion's kitchen, and Saedia, who regrets the sprites' methods but counts them as allies, was told of it. In the audience chamber Presto sent a band of satyrs away with talk of a finer party in the next domain. Saedia then revealed that Elscieth has become Sylvaria and sleeps in a tree of dreams beyond the maze. In the gallery the Guild found a great mirror that shows the same room in darkness, and Saedia would not let it be taken down. Presto lured the creature Shambly out of the baths, wounding him, and for the work Saedia gave the Guild a broom of flying.
+
+*Guild members present:* [Mirjam](https://championsguildrpg.com/characters/444/backstory) · [Anise](https://championsguildrpg.com/characters/466/backstory) · [Ember](https://championsguildrpg.com/characters/521/backstory) · [Ivankor Scalebound](https://championsguildrpg.com/characters/296/backstory) · [Presto](https://championsguildrpg.com/characters/523/backstory)
+
+[Read the full quest record →](https://championsguildrpg.com/questLogs/737)
+<!-- /quest:737 -->
 <!-- chronicle:timeline:end -->
 
 <!-- chronicle:lists:start -->

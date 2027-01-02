@@ -37,5 +37,6 @@ Saedia is the seneschal of the Feywild reflection of Raventree Estate. She set t
 **Quest appearances:**
 
 - 15 Dec 1026: [Ashes of Inheritance: Part 5](https://championsguildrpg.com/questLogs/730)
+- 22 Dec 1026: [Ashes of Inheritance: Part 6](https://championsguildrpg.com/questLogs/737)
 
 <!-- guild-archive-record:end -->

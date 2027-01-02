@@ -137,6 +137,11 @@ The great wars are over, but Eryndor is not truly at peace. Old grudges, new wea
 
 Awakenings of the mysterious Old Blood are becoming more frequent throughout Eryndor. No one yet understands why. Those who awaken are said to carry a mark and a cost that cannot be avoided or lessened. No Guild quest bears on the cause.
 
+### [[Footprints in the Ash]]
+*Active · Nation*
+
+The phoenix beneath Ash-Korrath is dead, and a second elemental has now been found tainted. The Leviathan beneath the Scar of Vaelor's drowned oasis was woken by corrupting orbs set beside its pearls. The Champions Guild destroyed the orbs and relit the pearls, and the creature sleeps again. The sabotage looks like the work of one patient person who understands the Scar's elemental magic. Most of the Leviathan's power was being drawn away, as the phoenix's was, and Guild members believe the four elementals feed a seal or lock that someone is taking apart. Two sites remain, and both may already have been tampered with.
+
 ### [[Lexovar's Hidden War]]
 *Ongoing · Nation · Intrigue & Crime*
 
@@ -152,11 +157,6 @@ A vast collection of genealogies, hidden roads, treaties, testimony and cultural
 
 The sentient bell-construct called Knell has escaped the Arcanum. It was born when mixed magic at the Arcanum woke a bell to awareness, and in May wild magic surged through the academy from the bell tower. The Champions Guild stopped the immediate threat and saved the school, but Knell fled before it could be destroyed or contained. Its whereabouts are unknown, and it is said to seek vengeance on the students whose magic brought it to life.
 
-### [[Footprints in the Ash]]
-*Quiet · Nation*
-
-The phoenix beneath Ash-Korrath is dead, and a second elemental has now been found tainted. The Leviathan beneath the Scar of Vaelor's drowned oasis was woken by corrupting orbs set beside its pearls. The Champions Guild destroyed the orbs and relit the pearls, and the creature sleeps again. The sabotage looks like the work of one patient person who understands the Scar's elemental magic. Most of the Leviathan's power was being drawn away, as the phoenix's was, and Guild members believe the four elementals feed a seal or lock that someone is taking apart. Two sites remain, and both may already have been tampered with.
-
 ## The Guild's Own Stories
 
 *Debts, rescues, rivals and old wounds: the stories the Guild's members carry.*
@@ -169,7 +169,7 @@ Dark Knight is searching for Jester Bane, a member of the Guild of Blades and th
 ### [[Ashes of Inheritance]]
 *Active · Personal*
 
-Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them. The Champions Guild found the manor ransacked and laid the ballroom's dancing ghosts to rest, then fled two wraiths through a forced portal into a Feywild reflection of Raventree. There the butler Usk, alive and of elven blood, asked them to win the favour of Lady Elscieth Corvinarus so that she might free him. The Guild has since learned that Elscieth, consumed by her power over the estate, has become Sylvaria, and that the seneschal Saedia and the groundskeeper Chirneros keep her asleep in a tree of dreams beyond the maze. A force called the Revel fills the dining and dance halls, and the Red Scullion may be behind it. The Guild has refused the sprites' offer to poison the Scullion's kitchen herbs, and the creature Shambly now roams the grounds near the maze. The groundskeeper Tymnas has vanished, and four successors have died. Why the household vanished is not known.
+Byscilla Corvinarus-Danos has inherited Raventree Estate in the County of Frostford, but twenty-four years ago everyone in the house vanished, her mother among them. The Champions Guild found the manor ransacked and laid the ballroom's dancing ghosts to rest, then fled two wraiths through a forced portal into a Feywild reflection of Raventree. There the butler Usk, alive and of elven blood, asked them to win the favour of Lady Elscieth Corvinarus so that she might free him. The Guild has since learned that Elscieth, consumed by her power over the estate, has become Sylvaria, and that the seneschal Saedia and the groundskeeper Chirneros keep her asleep in a tree of dreams beyond the maze. A force called the Revel fills the dining and dance halls, and the Red Scullion may be behind it. The Guild has refused the sprites' offer to poison the Scullion's kitchen herbs, and the creature Shambly, wounded, now roams the grounds near the maze. A great mirror in the gallery shows the same room in darkness, and Saedia would not allow it to be taken down. The groundskeeper Tymnas has vanished, and four successors have died. Why the household vanished is not known.
 
 ### [[Marnie's Prophecy]]
 *Active · Personal*
@@ -208,6 +208,7 @@ what did Marnie's prophecy revel
 
 ## Past digests
 
+- [[This Week in Eryndor 1027-01-02]]
 - [[This Week in Eryndor 1026-12-26]]
 - [[This Week in Eryndor 1026-12-19]]
 - [[This Week in Eryndor 1026-12-12]]

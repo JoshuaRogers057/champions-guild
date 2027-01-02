@@ -5,23 +5,19 @@ tags:
   - digest
 ---
 
-> [!note] The newest weekly digest, for 26 Dec 1026. Earlier weeks: [[Current Stories#Past digests|past digests]].
+> [!note] The newest weekly digest, for 2 Jan 1027. Earlier weeks: [[Current Stories#Past digests|past digests]].
 
-# A Sleeping Lady in the Feywild, and a Medusa Sold at Auction
+# A Rebuilt Arena, a Hidden Lounge, and a Yuletide Death
 
-In the Feywild reflection of Raventree, the Guild has learned where the lady of the estate sleeps. Beyond it, a stolen statue and a monster of the Far Realm have been dealt with.
+In Eryndor the Yule season passed in arenas, mansions and fey bargains. In the Feywild reflection of Raventree, the Guild learned more of the mirror in the gallery and of the creature loose near the maze.
 
 ## Major developments
 
-- Five members of the Champions Guild refused the sprites' offer to poison the Red Scullion's kitchen herbs and sent a group of satyrs away from the estate. Saedia revealed that Elscieth has become Sylvaria and sleeps in a tree of dreams beyond the maze. No one remembers the lord she overthrew. ([[Ashes of Inheritance]]) [Quest record](https://championsguildrpg.com/questLogs/730)
-- Six members of the Champions Guild recovered a stolen statue, a scroll and the Howler's Blade from an illicit auction outside Lexavar for Lady Catherine. The statue proved to be a petrified medusa, and the artificer Nasira Blackwell's Steelborn partner was found to be among those held for sale. ([[Marnie's Prophecy]]) [Quest record](https://championsguildrpg.com/questLogs/733)
-- Five members of the Champions Guild put down Mother, whose Far Realm monsters had been taking children, and saved some of the corrupted ones. Tartaglia returned from hiding, and Davian Stone found hints toward a resolution of his own. [Quest record](https://championsguildrpg.com/questLogs/734)
-- Five members of the Champions Guild followed a pale light through the swamp to the ghost of a druid, and destroyed the corrupt druid who had seized his family's grove. The many lost souls bound there found peace. [Quest record](https://championsguildrpg.com/questLogs/731)
-- Four members of the Champions Guild cleared a goblin hideout and recovered the crops, tools and animals stolen from Lady Arixis Zibble's farmland. [Quest record](https://championsguildrpg.com/questLogs/732)
-- Four members of the Champions Guild answered a call from the hamlet of Glasslyn and returned its missing cows, after defeating helmed horrors and an owlbear with her cubs, and scaring off a pack of wolves. [Quest record](https://championsguildrpg.com/questLogs/729)
+- Five members of the Champions Guild refused the sprites' offer to poison the Red Scullion's kitchen herbs and sent a group of satyrs away from the estate. Saedia confirmed that Elscieth has become Sylvaria, and a great mirror in the gallery shows the same room in darkness. The creature Shambly was driven from the baths and now roams near the maze. ([[Ashes of Inheritance]]) [Quest record](https://championsguildrpg.com/questLogs/737)
+- Six members of the Champions Guild returned to the Brass Ladle, which Tobin rebuilt after its sacking with the Guild's help and which now serves as both restaurant and dinner theatre. They won through three arena challenges, including a fight against the Golden Goose and its mother, and left Tobin's attraction unharmed. [Quest record](https://championsguildrpg.com/questLogs/735)
+- Four members of the Champions Guild cleared sahuagin from a hidden part of the Spens sewers, at the request of Garrius Thorn, after being led blindfolded to a lounge hidden behind layers of magic. One sahuagin barked at them in Abyssal and fled. A letter found among the dead carries a note no one has yet deciphered. [Quest record](https://championsguildrpg.com/questLogs/738)
+- Four members of the Champions Guild woke an old man at the request of a fey spirit, after searching his empty home. An apparition warned them off, saying he was paying his due after 99 years of service. He died of fright, and his Mistress was said to be coming to collect. [Quest record](https://championsguildrpg.com/questLogs/740)
+- Five members of the Champions Guild sprang the traps of a merchant's house in Ciliren on Christmas Eve. The work proved to be that of Nell, a young gnomish artificer left at home over the Yuletide celebrations. The two burglars stayed in her care. [Quest record](https://championsguildrpg.com/questLogs/739)
+- Four members of the Champions Guild spent Yuletide at Lady Catherine's country estate, where several guests had been changed into animals. They restored three guests and identified the culprit. [Quest record](https://championsguildrpg.com/questLogs/742)
 
-## New threads
-
-- Marnie's Prophecy: a new story has begun. ([[Marnie's Prophecy]]) [Quest record](https://championsguildrpg.com/questLogs/733)
-
-*Permanent link to this week: [[This Week in Eryndor 1026-12-26]]*
+*Permanent link to this week: [[This Week in Eryndor 1027-01-02]]*
